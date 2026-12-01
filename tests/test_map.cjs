@@ -22,6 +22,7 @@ function app() {
   function element(id = '') {
     return { id, style: {}, value: id === 'prefFilter' ? 'ALL' : '', textContent: '', innerHTML: '',
       listeners: {}, children: [], appendChild(child) { this.children.push(child); },
+      showModal() { this.open = true; }, close() { this.open = false; },
       addEventListener(type, callback) { this.listeners[type] = callback; } };
   }
   const checkboxes = ['1', '2', '3', '4', '5', '6-7', '8-9', '10+'].map(value => ({
@@ -285,4 +286,42 @@ test('shops without coordinates are deferred while other shops remain visible', 
   await view.ready();
   assert.equal(view.cluster.layers.length, shops.length);
   assert.equal(view.elements.get('stats').textContent, '表示店舗数: 3 / 台数合計: 6');
+  const toggle = view.elements.get('unlocatedToggle');
+  assert.equal(toggle.hidden, false);
+  assert.equal(toggle.textContent, '位置未登録：1店舗 ›');
+  toggle.listeners.click();
+  assert.equal(view.elements.get('unlocatedDialog').open, true);
+  view.elements.get('closeUnlocated').listeners.click();
+  assert.equal(view.elements.get('unlocatedDialog').open, false);
+});
+
+test('unlocated list escapes store data and searches by name and address without inferred coordinates', async () => {
+  const view = app();
+  const missing = { ...shops[0], name: '店 <A>', address: '住所 & ビル', loc_id: 'pending-A', lat: null, lng: null };
+  view.respond('data/shops_latest.json', { shops: [...shops, missing] });
+  view.respond('data/updates.json', {}, 503);
+  await view.ready();
+  const content = view.elements.get('unlocatedList').innerHTML;
+  assert.match(content, /店 &lt;A&gt;/);
+  assert.match(content, /住所 &amp; ビル/);
+  const links = [...content.matchAll(/href="([^"]+)"/g)].map(match => new URL(match[1].replaceAll('&amp;', '&')));
+  assert.equal(links[0].searchParams.get('loc_id'), missing.loc_id);
+  assert.equal(links[1].pathname, '/maps/search/');
+  assert.equal(links[1].searchParams.get('query'), `${missing.name} ${missing.address}`);
+  assert.equal(view.cluster.layers.length, shops.length);
+  view.elements.get('searchBox').value = 'no match';
+  view.elements.get('searchBox').listeners.input({});
+  assert.equal(view.elements.get('unlocatedToggle').textContent, '位置未登録：1店舗 ›');
+  assert.equal(view.elements.get('unlocatedList').innerHTML, content);
+});
+
+test('unlocated entry is hidden when all shops have coordinates, and invalid IDs have no official link', async () => {
+  const view = await loadedApp();
+  assert.equal(view.elements.get('unlocatedToggle').hidden, true);
+  assert.equal(view.elements.get('unlocatedList').innerHTML, '');
+  vm.runInContext(`originalShops = [{ name: '未登録', address: '東京都', loc_id: 'bad"><script>', lat: null, lng: 139 }]; renderUnlocatedShops();`, view.context);
+  const content = view.elements.get('unlocatedList').innerHTML;
+  assert.equal((content.match(/<a\b/g) ?? []).length, 1);
+  assert.ok(!content.includes('appspot.com'));
+  assert.ok(!content.includes('<script>'));
 });

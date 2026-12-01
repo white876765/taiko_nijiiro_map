@@ -110,7 +110,7 @@ html, body {
     top: 60px;
     left: 10px;               /* ← 左固定 */
     width: 260px;             /* ← 固定幅にする */
-    
+
     max-height: 70vh;
     overflow-y: auto;
 
@@ -187,6 +187,81 @@ html, body {
   cursor: pointer;
   font-size: 18px;
   font-weight: bold;
+}
+
+#unlocatedToggle {
+  margin-top: 8px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #007bff;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+#unlocatedToggle:hover { text-decoration: underline; }
+#unlocatedToggle:focus-visible,
+#unlocatedDialog :focus-visible { outline: 2px solid #1967d2; outline-offset: 3px; }
+#unlocatedDialog {
+  position: fixed;
+  inset: 70px 10px auto auto;
+  margin: 0;
+  padding: 0;
+  width: 360px;
+  max-width: calc(100vw - 20px);
+  max-height: calc(100dvh - 90px);
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  color: #222;
+  font-size: 13px;
+  box-shadow: 0 8px 28px rgba(0,0,0,.25);
+}
+#unlocatedDialog[open] { display: flex; flex-direction: column; }
+#unlocatedDialog::backdrop { background: rgba(0,0,0,.25); }
+.unlocated-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px 0;
+}
+#unlocatedTitle { margin: 0; font-size: 16px; }
+#closeUnlocated {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #555;
+  font-size: 20px;
+  cursor: pointer;
+}
+#closeUnlocated:hover { background: #f1f3f5; }
+#unlocatedDescription { margin: 6px 16px 12px; color: #666; line-height: 1.6; }
+#unlocatedList {
+  min-height: 0;
+  margin: 0;
+  padding: 0 16px 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  list-style: none;
+}
+#unlocatedList li { padding: 14px 0; border-top: 1px solid #e5e7eb; overflow-wrap: anywhere; }
+.unlocated-address { margin: 6px 0 8px; color: #666; line-height: 1.6; }
+.unlocated-links { display: flex; gap: 16px; flex-wrap: wrap; }
+.unlocated-links a { color: #1967d2; text-underline-offset: 3px; line-height: 1.8; }
+@media (max-width: 768px) {
+  #unlocatedDialog {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: 100%;
+    max-height: 75dvh;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
 }
 
 </style>
@@ -266,7 +341,17 @@ html, body {
   <hr>
 
   <div id="updateHistory"></div>
+  <button id="unlocatedToggle" type="button" aria-haspopup="dialog" aria-controls="unlocatedDialog" hidden></button>
 </div>
+
+<dialog id="unlocatedDialog" aria-labelledby="unlocatedTitle" aria-describedby="unlocatedDescription">
+  <div class="unlocated-header">
+    <h2 id="unlocatedTitle">位置未登録の店舗</h2>
+    <button id="closeUnlocated" type="button" aria-label="閉じる" autofocus>×</button>
+  </div>
+  <p id="unlocatedDescription">住所を確認できる店舗です。<br>地図上には表示していません。</p>
+  <ul id="unlocatedList"></ul>
+</dialog>
 
 <div id="updateModal">
   <div id="updateModalContent">
@@ -280,7 +365,7 @@ html, body {
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 
-<script src="map.js?v=1189e0055af3"></script>
+<script src="map.js?v=028c3c3e9671"></script>
 
 </body>
 </html>

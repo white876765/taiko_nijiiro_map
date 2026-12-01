@@ -77,6 +77,36 @@ function matchMachineFilter(m, filters) {
   return false;
 }
 
+function hasCoordinates(shop) {
+  return Number.isFinite(shop.lat) && Number.isFinite(shop.lng) &&
+    Math.abs(shop.lat) <= 90 && Math.abs(shop.lng) <= 180;
+}
+
+function officialShopURL(shop) {
+  return typeof shop.loc_id === "string" && /^[A-Za-z0-9_-]+$/.test(shop.loc_id)
+    ? "https://essential-truth-92204.appspot.com/S12/detail?loc_id=" + encodeURIComponent(shop.loc_id)
+    : null;
+}
+
+// 座標未登録の一覧はフィルタによらず、取得済みの全店舗を対象にする。
+function renderUnlocatedShops() {
+  const shops = originalShops.filter(shop => !hasCoordinates(shop));
+  const toggle = document.getElementById("unlocatedToggle");
+  toggle.hidden = shops.length === 0;
+  toggle.textContent = `位置未登録：${shops.length}店舗 ›`;
+  document.getElementById("unlocatedList").innerHTML = shops.map(shop => {
+    const officialURL = officialShopURL(shop);
+    const searchURL = "https://www.google.com/maps/search/?api=1&query=" +
+      encodeURIComponent(`${shop.name ?? ""} ${shop.address ?? ""}`.trim());
+    return `<li><strong>${escapeHTML(shop.name)}</strong>` +
+      `<p class="unlocated-address">${escapeHTML(shop.address)}</p>` +
+      `<div class="unlocated-links">` +
+      (officialURL ? `<a href="${escapeHTML(officialURL)}" target="_blank" rel="noopener noreferrer">公式ページ ↗</a>` : "") +
+      `<a href="${escapeHTML(searchURL)}" target="_blank" rel="noopener noreferrer"` +
+      ` aria-label="地図で探す（Googleマップ、新しいタブで開く）">地図で探す ↗</a></div></li>`;
+  }).join("");
+}
+
 // ===== マーカー描画 =====
 function renderMap({ fitView = false } = {}) {
   cluster.clearLayers();
@@ -86,7 +116,7 @@ function renderMap({ fitView = false } = {}) {
   let count=0, total=0, bounds=[];
 
   for (const shop of originalShops) {
-    if (!shop.lat || !shop.lng) continue;
+    if (!hasCoordinates(shop)) continue;
     if (pref !== "ALL" && shop.pref !== pref) continue;
     bounds.push([shop.lat, shop.lng]);
     if (!matchMachineFilter(shop.machines, filters)) continue;
@@ -94,8 +124,9 @@ function renderMap({ fitView = false } = {}) {
 
     const directionsURL = "https://www.google.com/maps/dir/?api=1&destination=" +
       encodeURIComponent(`${shop.lat},${shop.lng}`);
-    const officialLink = typeof shop.loc_id === "string" && /^[A-Za-z0-9_-]+$/.test(shop.loc_id)
-      ? `<a class="shop-official" href="https://essential-truth-92204.appspot.com/S12/detail?loc_id=${encodeURIComponent(shop.loc_id)}"` +
+    const officialURL = officialShopURL(shop);
+    const officialLink = officialURL
+      ? `<a class="shop-official" href="${escapeHTML(officialURL)}"` +
         ` target="_blank" rel="noopener noreferrer" aria-label="公式の設置店舗情報（新しいタブで開く）">公式の設置店舗情報 ↗</a>`
       : "";
     const popup = `<strong>${escapeHTML(shop.name)}</strong><br>${escapeHTML(shop.address)}` +
@@ -281,6 +312,7 @@ async function loadData() {
   originalShops.forEach(shop => {
     if (!shop.pref && shop.address) shop.pref = shop.address.split(" ")[0];
   });
+  renderUnlocatedShops();
   const prefs = new Set(originalShops.map(shop => shop.pref));
   PREF_ORDER.forEach(pref => {
     if (prefs.has(pref)) {
@@ -296,6 +328,16 @@ async function loadData() {
 const dataReady = loadData();
 
 // ===== イベント =====
+const unlocatedDialog = document.getElementById("unlocatedDialog");
+document.getElementById("unlocatedToggle").addEventListener("click", () => {
+  unlocatedDialog.showModal();
+  document.getElementById("unlocatedList").scrollTop = 0;
+});
+document.getElementById("closeUnlocated").addEventListener("click", () => unlocatedDialog.close());
+unlocatedDialog.addEventListener("click", e => {
+  if (e.target === unlocatedDialog) unlocatedDialog.close();
+});
+
 document.querySelectorAll(".machineFilter").forEach(cb=>cb.addEventListener("change",renderMap));
 searchBox.addEventListener("input",renderMap);
 prefFilter.addEventListener("change",()=>renderMap({ fitView: true }));
