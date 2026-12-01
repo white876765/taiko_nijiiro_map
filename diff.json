@@ -1,8 +1,665 @@
 {
-  "date": "2026-11-24",
-  "has_update": false,
-  "added": [],
-  "removed": [],
-  "machine_changed": [],
-  "shop_changed": []
+  "date": "2026-12-01",
+  "has_update": true,
+  "added": [
+    {
+      "name": "MEGAGET釧路",
+      "address": "北海道 釧路郡釧路町 木場 2-1",
+      "pref": "北海道",
+      "machines": 2,
+      "area": "JP-01",
+      "loc_id": "zbKLO5Bsgnt-KiSlDXD3vw",
+      "id": "zbKLO5Bsgnt-KiSlDXD3vw",
+      "lat": 43.009205,
+      "lng": 144.409919
+    },
+    {
+      "name": "キャッツアイ宮の森",
+      "address": "北海道 札幌市中央区 宮の森三条 1-5-35",
+      "pref": "北海道",
+      "machines": 1,
+      "area": "JP-01",
+      "loc_id": "r45mtmSLPAyjCi-bsZGz4w",
+      "id": "r45mtmSLPAyjCi-bsZGz4w",
+      "lat": 43.067488,
+      "lng": 141.307938
+    },
+    {
+      "name": "イオン札幌西岡",
+      "address": "北海道 札幌市豊平区 西岡三条 3-4-1　イオン札幌西岡店2Fゲームコーナー",
+      "pref": "北海道",
+      "machines": 1,
+      "area": "JP-01",
+      "loc_id": "oqZtAnO4bXeEP4HTrheCZQ",
+      "id": "oqZtAnO4bXeEP4HTrheCZQ",
+      "lat": 43.018465,
+      "lng": 141.387296
+    },
+    {
+      "name": "ルスツリゾートゲームワールド",
+      "address": "北海道 虻田郡留寿都村 字泉川 13",
+      "pref": "北海道",
+      "machines": 1,
+      "area": "JP-01",
+      "loc_id": "muQthoNOHeOkMZeN91gCyQ",
+      "id": "muQthoNOHeOkMZeN91gCyQ",
+      "lat": 42.73677,
+      "lng": 140.910574
+    },
+    {
+      "name": "MIRAINOイオンモール伊達",
+      "address": "福島県 伊達市 堂ノ内 地区土地区画整理事業地内　イオンモール伊達3F",
+      "pref": "福島県",
+      "machines": 3,
+      "area": "JP-07",
+      "loc_id": "KalclKuVpZHNZkyYjGpXtQ",
+      "id": "KalclKuVpZHNZkyYjGpXtQ",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "アピナラパークいわき",
+      "address": "福島県 いわき市 中央台飯野 4-1　 ラパークいわき内",
+      "pref": "福島県",
+      "machines": 2,
+      "area": "JP-07",
+      "loc_id": "fGXc-6y64A42sWuRu4-0UA",
+      "id": "fGXc-6y64A42sWuRu4-0UA",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "モーリーファンタジー伊達",
+      "address": "福島県 伊達市 堂ノ内 地区土地区画整理事業地内　イオンモール伊達3F",
+      "pref": "福島県",
+      "machines": 1,
+      "area": "JP-07",
+      "loc_id": "A9fS7LWhPl-aJcHmDK5t_Q",
+      "id": "A9fS7LWhPl-aJcHmDK5t_Q",
+      "lat": 37.826415,
+      "lng": 140.505908
+    },
+    {
+      "name": "モーリーファンタジーそよらひたち野うしく",
+      "address": "茨城県 牛久市 ひたち野東 1-23-1　そよらひたち野うしく2F",
+      "pref": "茨城県",
+      "machines": 1,
+      "area": "JP-08",
+      "loc_id": "daL_NJr3Q32l4K0wxixViA",
+      "id": "daL_NJr3Q32l4K0wxixViA",
+      "lat": 36.009252,
+      "lng": 140.160086
+    },
+    {
+      "name": "ファミリーランド和光",
+      "address": "埼玉県 和光市 丸山台 1-9-3　イトーヨーカドー和光店3F",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "Mn60ZP9jQ5Jib6U-PSvGQw",
+      "id": "Mn60ZP9jQ5Jib6U-PSvGQw",
+      "lat": 35.786443,
+      "lng": 139.61222
+    },
+    {
+      "name": "アミュージアム茂原",
+      "address": "千葉県 茂原市 高師 1619-1",
+      "pref": "千葉県",
+      "machines": 1,
+      "area": "JP-12",
+      "loc_id": "KNeXGSJNVHfbRR81PcpoEw",
+      "id": "KNeXGSJNVHfbRR81PcpoEw",
+      "lat": 35.436923,
+      "lng": 140.284756
+    },
+    {
+      "name": "NICOPA幕張",
+      "address": "千葉県 習志野市 芝園 1-4-1　島忠ホームズ幕張店2F",
+      "pref": "千葉県",
+      "machines": 1,
+      "area": "JP-12",
+      "loc_id": "6rUq1VCENi7vOvBVR8EjKw",
+      "id": "6rUq1VCENi7vOvBVR8EjKw",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "イトーヨーカドーアリオ葛西",
+      "address": "東京都 江戸川区 東葛西 9-3-3　アリオ葛西",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "THjwwoLghjQKVl76GIIozw",
+      "id": "THjwwoLghjQKVl76GIIozw",
+      "lat": 35.653768,
+      "lng": 139.882249
+    },
+    {
+      "name": "イトーヨーカドー小岩",
+      "address": "東京都 江戸川区 西小岩 1-24-1",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "lat": 35.733625,
+      "lng": 139.881368
+    },
+    {
+      "name": "プレイランド川崎",
+      "address": "神奈川県 川崎市川崎区 小田栄 2-2-1　エスパ川崎店3F",
+      "pref": "神奈川県",
+      "machines": 2,
+      "area": "JP-14",
+      "loc_id": "rijikWxhn0AhAekIU_i08w",
+      "id": "rijikWxhn0AhAekIU_i08w",
+      "lat": 35.514628,
+      "lng": 139.708778
+    },
+    {
+      "name": "GiGO 本厚木",
+      "address": "神奈川県 厚木市 中町 4-15-9",
+      "pref": "神奈川県",
+      "machines": 1,
+      "area": "JP-14",
+      "loc_id": "Ep8tBi7yccD3iMy9IQmm5w",
+      "id": "Ep8tBi7yccD3iMy9IQmm5w",
+      "lat": 35.439046,
+      "lng": 139.361906
+    },
+    {
+      "name": "森の駅旭丘",
+      "address": "山梨県 南都留郡山中湖村 平野 506-296",
+      "pref": "山梨県",
+      "machines": 1,
+      "area": "JP-19",
+      "loc_id": "LNK5WFDT-PMEqG9ACmvXhg",
+      "id": "LNK5WFDT-PMEqG9ACmvXhg",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "キッズトレイン松崎",
+      "address": "静岡県 賀茂郡松崎町 江奈 303-1　マックスバリュ松崎店1F",
+      "pref": "静岡県",
+      "machines": 1,
+      "area": "JP-22",
+      "loc_id": "4NreJ4YpeJ706JmMBu9sNA",
+      "id": "4NreJ4YpeJ706JmMBu9sNA",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "ゲームゾーン東海通",
+      "address": "愛知県 名古屋市港区 港明 1-10-28　MEGAドン・キホーテUNY東海通店1F",
+      "pref": "愛知県",
+      "machines": 1,
+      "area": "JP-23",
+      "loc_id": "nWkROWxlQTLepNatL5T5zQ",
+      "id": "nWkROWxlQTLepNatL5T5zQ",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "name": "アピナ菰野",
+      "address": "三重県 三重郡菰野町 宿野 357　イオンタウン菰野1F",
+      "pref": "三重県",
+      "machines": 2,
+      "area": "JP-24",
+      "loc_id": "iRGQMeW9OtlAU1s4Oq_zdg",
+      "id": "iRGQMeW9OtlAU1s4Oq_zdg",
+      "lat": 35.006214,
+      "lng": 136.528951
+    },
+    {
+      "name": "ホテル花水木サーカス・サーカス",
+      "address": "三重県 桑名市 長島町浦安 333　ホテル花水木本館1F",
+      "pref": "三重県",
+      "machines": 1,
+      "area": "JP-24",
+      "loc_id": "rETqzUEPxNBi2aN0JEmDWQ",
+      "id": "rETqzUEPxNBi2aN0JEmDWQ",
+      "lat": 35.027829,
+      "lng": 136.730133
+    },
+    {
+      "name": "モーリーファンタジー島忠ホームズ寝屋川",
+      "address": "大阪府 寝屋川市 日新町 3-15　島忠ホームズ寝屋川店2F",
+      "pref": "大阪府",
+      "machines": 1,
+      "area": "JP-27",
+      "loc_id": "BFluFVhE2t2YL38TyPlBIg",
+      "id": "BFluFVhE2t2YL38TyPlBIg",
+      "lat": 34.781861,
+      "lng": 135.621636
+    },
+    {
+      "name": "ハローズガーデン加古川",
+      "address": "兵庫県 加古川市 別府町緑町 2　イトーヨーカドー加古川店3F",
+      "pref": "兵庫県",
+      "machines": 2,
+      "area": "JP-28",
+      "loc_id": "2oZLXoLTUs1eLVQ0YZgMmA",
+      "id": "2oZLXoLTUs1eLVQ0YZgMmA",
+      "lat": 34.726971,
+      "lng": 134.848083
+    },
+    {
+      "name": "タイトーFステーションゆめタウン東広島",
+      "address": "広島県 東広島市 西条町土与丸 1-5-7　ゆめタウン東広島4F",
+      "pref": "広島県",
+      "machines": 2,
+      "area": "JP-34",
+      "loc_id": "0KkyZghU5MT5lygeBoov5Q",
+      "id": "0KkyZghU5MT5lygeBoov5Q",
+      "lat": 34.42695,
+      "lng": 132.750133
+    },
+    {
+      "name": "パスカワールド宇土",
+      "address": "熊本県 宇土市 善道寺町綾織 95　宇土シティモール内",
+      "pref": "熊本県",
+      "machines": 5,
+      "area": "JP-43",
+      "loc_id": "5NxTjNl-0qwReneR60grLQ",
+      "id": "5NxTjNl-0qwReneR60grLQ",
+      "lat": 32.683805,
+      "lng": 130.669776
+    }
+  ],
+  "removed": [
+    {
+      "name": "PALO釧路",
+      "address": "北海道 釧路郡釧路町 桂木 1-1-7　イオン釧路店2F",
+      "pref": "北海道",
+      "machines": 2,
+      "area": "JP-01",
+      "loc_id": "65Q_NIz9GQiKQu9PQV7P_A",
+      "id": "65Q_NIz9GQiKQu9PQV7P_A",
+      "lat": 43.0091,
+      "lng": 144.404752
+    },
+    {
+      "name": "ピーターパンと仲間たち函館",
+      "address": "北海道 函館市 美原 1-3-1　グランディールイチイ1F",
+      "pref": "北海道",
+      "machines": 1,
+      "area": "JP-01",
+      "loc_id": "7szZR3gNGKg-8KmMrggtCQ",
+      "id": "7szZR3gNGKg-8KmMrggtCQ",
+      "lat": 41.813443,
+      "lng": 140.758461
+    },
+    {
+      "name": "ゲオ青森浜館",
+      "address": "青森県 青森市 浜館 3-3-18",
+      "pref": "青森県",
+      "machines": 1,
+      "area": "JP-02",
+      "loc_id": "QGTJE77TpmtRipSV9GK9Lg",
+      "id": "QGTJE77TpmtRipSV9GK9Lg",
+      "lat": 40.807522,
+      "lng": 140.787076
+    },
+    {
+      "name": "キッズパークイオンタウン名取",
+      "address": "宮城県 名取市 飯野坂 3-5-10　イオンタウン名取内",
+      "pref": "宮城県",
+      "machines": 1,
+      "area": "JP-04",
+      "loc_id": "VahOSZ76ZGDzg6AgL9R5lw",
+      "id": "VahOSZ76ZGDzg6AgL9R5lw",
+      "lat": 38.157474,
+      "lng": 140.887086
+    },
+    {
+      "name": "ソユーゲームフィールド矢本",
+      "address": "宮城県 東松島市 小松 字上浮足43　イオンタウン矢本",
+      "pref": "宮城県",
+      "machines": 1,
+      "area": "JP-04",
+      "loc_id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "lat": 38.425195,
+      "lng": 141.202975
+    },
+    {
+      "name": "モーリーファンタジー佐原東",
+      "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
+      "pref": "茨城県",
+      "machines": 1,
+      "area": "JP-08",
+      "loc_id": "QF1_-d-VJG6_02tSguzTmw",
+      "id": "QF1_-d-VJG6_02tSguzTmw",
+      "lat": 35.91754,
+      "lng": 140.488984
+    },
+    {
+      "name": "モーリーファンタジーさくら",
+      "address": "栃木県 さくら市 櫻野 1551　イオンタウンさくら　ザ・ビッグエクストラさくら店1F",
+      "pref": "栃木県",
+      "machines": 2,
+      "area": "JP-09",
+      "loc_id": "-7dm9HLmPzRsIwxfKLy3Yg",
+      "id": "-7dm9HLmPzRsIwxfKLy3Yg",
+      "lat": 36.689675,
+      "lng": 139.979119
+    },
+    {
+      "name": "モールプラザ草加",
+      "address": "埼玉県 草加市 中央 1-6　モールプラザ草加内ゲームコーナー",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "BxKOQ83sTPNitk_FbpiYfA",
+      "id": "BxKOQ83sTPNitk_FbpiYfA",
+      "lat": 35.799719,
+      "lng": 139.593185
+    },
+    {
+      "name": "ベイシア滑川モール店あそびのくに",
+      "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "lat": 36.059591,
+      "lng": 139.369047
+    },
+    {
+      "name": "京葉アローズ 小岩倉庫",
+      "address": "東京都 江戸川区 南小岩 1-6-6",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "EVYYasdmbuVTO205cNoPiw",
+      "id": "EVYYasdmbuVTO205cNoPiw",
+      "lat": 35.729657,
+      "lng": 139.890526
+    },
+    {
+      "name": "ベネクス川崎",
+      "address": "神奈川県 川崎市川崎区 鋼管通 4-8-3",
+      "pref": "神奈川県",
+      "machines": 2,
+      "area": "JP-14",
+      "loc_id": "xF5VtyJI4KUBcZEq97NxVw",
+      "id": "xF5VtyJI4KUBcZEq97NxVw",
+      "lat": 35.512081,
+      "lng": 139.713864
+    },
+    {
+      "name": "モーリーファンタジー福井",
+      "address": "福井県 福井市 松城町 12-7　パリオCITY2F",
+      "pref": "福井県",
+      "machines": 1,
+      "area": "JP-18",
+      "loc_id": "SBaNag7GI1YfYo5E1ozGxA",
+      "id": "SBaNag7GI1YfYo5E1ozGxA",
+      "lat": 36.062194,
+      "lng": 136.240686
+    },
+    {
+      "name": "ベイシア更埴店あそびのくに",
+      "address": "長野県 千曲市 桜堂 西沖333-1　ベイシア更埴店内",
+      "pref": "長野県",
+      "machines": 1,
+      "area": "JP-20",
+      "loc_id": "yVLlc-403qcbd2xCHcPUMg",
+      "id": "yVLlc-403qcbd2xCHcPUMg",
+      "lat": 36.527156,
+      "lng": 138.121633
+    },
+    {
+      "name": "あそびばViViD豊田",
+      "address": "愛知県 豊田市 東山町 1-5-1　イオン高橋店3F",
+      "pref": "愛知県",
+      "machines": 1,
+      "area": "JP-23",
+      "loc_id": "49o3SWUUKLHRCiQnj1wyJA",
+      "id": "49o3SWUUKLHRCiQnj1wyJA",
+      "lat": 35.087931,
+      "lng": 137.18451
+    },
+    {
+      "name": "ヨシヅヤ佐屋",
+      "address": "愛知県 愛西市 須依町前田面 95-1",
+      "pref": "愛知県",
+      "machines": 1,
+      "area": "JP-23",
+      "loc_id": "OtvI84p-x-lBLHtR3ilxhA",
+      "id": "OtvI84p-x-lBLHtR3ilxhA",
+      "lat": 35.151007,
+      "lng": 136.718006
+    },
+    {
+      "name": "タイトーFステーションりんくうシークル",
+      "address": "大阪府 泉佐野市 りんくう往来南 3",
+      "pref": "大阪府",
+      "machines": 2,
+      "area": "JP-27",
+      "loc_id": "Uto2YdLAH7jP3D9Vhwq74Q",
+      "id": "Uto2YdLAH7jP3D9Vhwq74Q",
+      "lat": 34.410022,
+      "lng": 135.298653
+    },
+    {
+      "name": "キッズサーカスベスピア堺インター",
+      "address": "大阪府 堺市西区 太平寺 711-1　ベスピア堺インター2F",
+      "pref": "大阪府",
+      "machines": 1,
+      "area": "JP-27",
+      "loc_id": "-ZesHwVk8gJX1clrYnQ5BQ",
+      "id": "-ZesHwVk8gJX1clrYnQ5BQ",
+      "lat": 34.512665,
+      "lng": 135.484275
+    },
+    {
+      "name": "namcoトナリエ大和高田",
+      "address": "奈良県 大和高田市 幸町 3-18　トナリエ大和高田3F",
+      "pref": "奈良県",
+      "machines": 3,
+      "area": "JP-29",
+      "loc_id": "8XUbGqkNv0X8vabTCBF_nA",
+      "id": "8XUbGqkNv0X8vabTCBF_nA",
+      "lat": 34.518007,
+      "lng": 135.744219
+    },
+    {
+      "name": "ゲオ今治鳥生",
+      "address": "愛媛県 今治市 南鳥生町 3-1-19",
+      "pref": "愛媛県",
+      "machines": 1,
+      "area": "JP-38",
+      "loc_id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "lat": 34.052587,
+      "lng": 133.010183
+    }
+  ],
+  "machine_changed": [
+    {
+      "id": "uJxQzTNrrdriiRrd32lFow",
+      "name": "GiGO すすきの",
+      "pref": "北海道",
+      "before": 3,
+      "after": 2
+    },
+    {
+      "id": "-Iz0AryYjPkYaKY6ZDm_hw",
+      "name": "モーリーファンタジースーパーセンター一関",
+      "pref": "岩手県",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "id": "_0i3SBm8Z6dqxjAkfi7x9g",
+      "name": "タイトーステーションイオンタウン水戸南",
+      "pref": "茨城県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "ENvVOJTN8qF1QVKlfkNWvg",
+      "name": "タイトーステーション宇都宮ベルモール",
+      "pref": "栃木県",
+      "before": 4,
+      "after": 3
+    },
+    {
+      "id": "YoquBXrzcKqDtA0NECan9A",
+      "name": "アミュージアム稲毛",
+      "pref": "千葉県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "IE8S8v5OeJApNil3ipeQhA",
+      "name": "アミュージアムフルルガーデン八千代",
+      "pref": "千葉県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "-zyYOs68QiR3Lnd3fIU7hA",
+      "name": "namcoダイナシティ小田原",
+      "pref": "神奈川県",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "id": "dDk-DmWfyZ2qlejL4M0WUA",
+      "name": "タイトーステーションファボーレ婦中",
+      "pref": "富山県",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "id": "CHttSbgIGqECi5jFmifYVw",
+      "name": "モーリーファンタジー高岡南",
+      "pref": "富山県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "vthWSWZdzYNzgUOX1AD_yQ",
+      "name": "キッズトレイン富士",
+      "pref": "静岡県",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "id": "s79vgn-hqBDJjmn8UsA_5g",
+      "name": "namcoららぽーと名古屋みなとアクルス",
+      "pref": "愛知県",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "id": "5D5UO_t4vXH4jM1CrVJKpQ",
+      "name": "namcoリーフウォーク稲沢",
+      "pref": "愛知県",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "id": "WeSRNd9WXL4NqeqDQtfu4w",
+      "name": "アピタ刈谷店シルクロード",
+      "pref": "愛知県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "PwRR7fvv5tLCMwCjRRNrMg",
+      "name": "ゲームランド草津",
+      "pref": "滋賀県",
+      "before": 3,
+      "after": 4
+    },
+    {
+      "id": "kml_j3RZog__CnXjweil9g",
+      "name": "namcoららぽーと門真",
+      "pref": "大阪府",
+      "before": 8,
+      "after": 9
+    },
+    {
+      "id": "g10xy42ESGkrvvEpJDeFFw",
+      "name": "namcoイオンモール鶴見緑地",
+      "pref": "大阪府",
+      "before": 6,
+      "after": 8
+    },
+    {
+      "id": "Du4XV8XFWB2-CJXuh4NCxw",
+      "name": "モーリーファンタジー社",
+      "pref": "兵庫県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "85WoF27r0DEm2EaJBDhJbA",
+      "name": "モーリーファンタジー西神中央",
+      "pref": "兵庫県",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "id": "cQGAGO_mbM4gUa2lIstiWA",
+      "name": "タイトーステーション広島紙屋町",
+      "pref": "広島県",
+      "before": 2,
+      "after": 3
+    },
+    {
+      "id": "fhCITICgbjHwHhRmQFxlrQ",
+      "name": "モーリーファンタジー高松",
+      "pref": "香川県",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "id": "HAfZ0GcOzBFVcS65RS_Tsg",
+      "name": "モーリーファンタジー佐賀",
+      "pref": "佐賀県",
+      "before": 1,
+      "after": 2
+    }
+  ],
+  "shop_changed": [
+    {
+      "id": "8bvPwzsrBaW-rq2wiZy28g",
+      "name": "namco秋田オーパ",
+      "pref": "秋田県",
+      "changes": {
+        "name": {
+          "before": "秋田OPAアミューズパーク",
+          "after": "namco秋田オーパ"
+        }
+      }
+    },
+    {
+      "id": "KghjKB2tYST8EaPsRehHhQ",
+      "name": "GiGO MEGAドン・キホーテUNY市原",
+      "pref": "千葉県",
+      "changes": {
+        "name": {
+          "before": "ハローズガーデン市原",
+          "after": "GiGO MEGAドン・キホーテUNY市原"
+        }
+      }
+    },
+    {
+      "id": "Ju5OQ__Z64kR67oRK8-vvw",
+      "name": "キッズパーク トライアル西友光が丘",
+      "pref": "東京都",
+      "changes": {
+        "name": {
+          "before": "キッズパーク リヴィン光が丘",
+          "after": "キッズパーク トライアル西友光が丘"
+        }
+      }
+    }
+  ]
 }
