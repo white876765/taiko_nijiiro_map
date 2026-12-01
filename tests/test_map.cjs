@@ -275,3 +275,14 @@ test('legacy or invalid loc_id does not produce a broken official link', async (
     assert.match(view.cluster.layers[0].popup, /shop-directions/);
   }
 });
+
+test('shops without coordinates are deferred while other shops remain visible', async () => {
+  const view = app();
+  view.respond('data/shops_latest.json', { shops: [
+    ...shops, { ...shops[0], id: 'pending', loc_id: 'pending', lat: null, lng: null }
+  ] });
+  view.respond('data/updates.json', {});
+  await view.ready();
+  assert.equal(view.cluster.layers.length, shops.length);
+  assert.equal(view.elements.get('stats').textContent, '表示店舗数: 3 / 台数合計: 6');
+});

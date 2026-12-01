@@ -185,6 +185,86 @@ class FetchTests(unittest.TestCase):
                 fetch.fetch_coordinates(Mock(), shop)
         self.assertEqual(shop, original)
 
+    def test_only_explicit_visible_no_map_notice_allows_missing_coordinates(self):
+        soup = BeautifulSoup('<h1>店舗</h1><div>地図情報はありません。</div>', "html.parser")
+        self.assertIsNone(fetch.parse_coordinates(soup))
+        for html in (
+            '<h1>Maintenance</h1>',
+            '<!-- 地図情報はありません。 -->',
+            '<script>地図情報はありません。</script>',
+            '<template>地図情報はありません。</template>',
+            '<div>地図情報はありません。</div><iframe id="gmap" src=""></iframe>',
+            '<div>地図情報はありません。</div><button id="routesearch_btn" onclick="broken()"></button>',
+        ):
+            with self.subTest(html=html), self.assertRaises(ValueError):
+                fetch.parse_coordinates(BeautifulSoup(html, "html.parser"))
+
+    def test_explicit_unregistered_coordinates_clear_old_values_and_keep_id(self):
+        shop = dict(sample_shops()[0], detail_url=f"{fetch.BASE}/detail?loc_id=loc-1")
+        soup = BeautifulSoup('<p>地図情報はありません。</p>', "html.parser")
+        with patch.object(fetch, "get_page", return_value=soup):
+            fetch.fetch_coordinates(Mock(), shop)
+        self.assertIsNone(shop["lat"])
+        self.assertIsNone(shop["lng"])
+        self.assertEqual(shop["id"], "loc-1")
+        self.assertNotIn("detail_url", shop)
+
+    def test_detail_http_errors_and_timeouts_still_fail_without_mutating_shop(self):
+        for error in (requests.HTTPError("503"), requests.Timeout("timeout")):
+            shop = dict(sample_shops()[0], detail_url=f"{fetch.BASE}/detail?loc_id=loc-1")
+            original = shop.copy()
+            with self.subTest(error=type(error).__name__), patch.object(fetch, "get_page", side_effect=error):
+                with self.assertRaises(RuntimeError):
+                    fetch.fetch_coordinates(Mock(), shop)
+            self.assertEqual(shop, original)
+
+    def test_unregistered_new_shop_is_saved_and_later_gets_coordinates_without_readdition(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            data = root / "data"
+            data.mkdir()
+            latest, previous = data / "shops_latest.json", data / "shops_prev.json"
+            baseline = sample_shops()
+            latest.write_text(json.dumps({"shops": baseline}), encoding="utf-8")
+            pending = dict(baseline[6], id="pending", loc_id="pending", name="Pending shop", pref="福島県")
+            current = baseline + [pending]
+            registered = False
+
+            def listing(session, area):
+                return [dict({k: v for k, v in shop.items() if k not in ("lat", "lng")},
+                             detail_url=f"{fetch.BASE}/detail?loc_id={shop['loc_id']}")
+                        for shop in current if shop["area"] == area]
+
+            def detail(session, url):
+                if url.endswith("=pending"):
+                    html = ('<button id="routesearch_btn" onclick="routeSearch(35.7,140.5)"></button>'
+                            if registered else '<h1>Pending shop</h1><p>地図情報はありません。</p>')
+                else:
+                    html = '<button id="routesearch_btn" onclick="routeSearch(35,139)"></button>'
+                return BeautifulSoup(html, "html.parser")
+
+            with patch.multiple(fetch, ROOT=root, DATA_DIR=data, LATEST=latest, PREV=previous), \
+                    patch.object(fetch, "create_session"), patch.object(fetch, "fetch_list", side_effect=listing), \
+                    patch.object(fetch, "get_page", side_effect=detail):
+                fetch.main()
+                saved = next(shop for shop in fetch.load_shops(latest) if shop["id"] == "pending")
+                self.assertEqual((saved["lat"], saved["lng"]), (None, None))
+                self.assertEqual(len(fetch.load_shops(latest)), 48)
+                diff = json.loads((root / "diff.json").read_text(encoding="utf-8"))
+                self.assertEqual([shop["id"] for shop in diff["added"]], ["pending"])
+                summary = (root / "diff_summary.md").read_text(encoding="utf-8")
+                self.assertIn("座標未登録（地図表示保留）: 1", summary)
+                self.assertIn(f"[Pending shop]({fetch.BASE}/detail?loc_id=pending)", summary)
+                registered = True
+                fetch.main()
+            saved = next(shop for shop in fetch.load_shops(latest) if shop["id"] == "pending")
+            self.assertEqual((saved["lat"], saved["lng"]), (35.7, 140.5))
+            diff = json.loads((root / "diff.json").read_text(encoding="utf-8"))
+            self.assertEqual((diff["added"], diff["removed"]), ([], []))
+            self.assertEqual(diff["shop_changed"][0]["changes"]["coordinates"],
+                             {"before": [None, None], "after": [35.7, 140.5]})
+            self.assertIn("座標未登録（地図表示保留）: 0", (root / "diff_summary.md").read_text(encoding="utf-8"))
+
     def run_in_temp(self, coordinate_error=False):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

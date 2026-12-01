@@ -1,5 +1,5 @@
 import requests
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 from urllib.parse import urlparse, parse_qs, urljoin
 from html import unescape
 from datetime import datetime, timezone, timedelta
@@ -174,7 +174,7 @@ def diff_shops(prev, curr):
 
     return added, removed, machine_changed, shop_changed
 
-def write_summary(added, removed, machine_changed, shop_changed=()):
+def write_summary(added, removed, machine_changed, shop_changed=(), missing_coordinates=()):
     lines = []
     lines.append("## 太鼓の達人 設置店舗 更新結果\n")
 
@@ -182,6 +182,7 @@ def write_summary(added, removed, machine_changed, shop_changed=()):
     lines.append(f"- 削除店舗: {len(removed)}")
     lines.append(f"- 台数変更: {len(machine_changed)}\n")
     lines.append(f"- 店舗情報変更: {len(shop_changed)}\n")
+    lines.append(f"- 座標未登録（地図表示保留）: {len(missing_coordinates)}\n")
 
     # 追加店舗
     if added:
@@ -223,6 +224,13 @@ def write_summary(added, removed, machine_changed, shop_changed=()):
             lines.append(f"- 【{change.get('pref', '不明')}】{change['name']}")
             for field, values in change["changes"].items():
                 lines.append(f"  - {labels[field]}: {values['before']} → {values['after']}")
+    if missing_coordinates:
+        lines.append("\n### ⚠️ 座標未登録（地図表示保留）")
+        lines.append("公式ページに地図情報がないため、店舗情報のみ保存しています。\n")
+        for shop in missing_coordinates:
+            name = shop["name"].replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+            url = f"{BASE}/detail?loc_id={make_shop_id(shop)}"
+            lines.append(f"- 【{shop.get('pref', '不明')}】[{name}]({url})（{shop.get('machines', '?')}台）")
     summary_text = "\n".join(lines)
 
     with open(ROOT / "diff_summary.md", "w", encoding="utf-8") as f:
@@ -385,6 +393,12 @@ def parse_coordinates(soup):
         if "q" in query:
             sources.append(tuple(map(float, query["q"][0].split(","))))
     if not sources:
+        no_map_notice = any(
+            not isinstance(node, Comment) and node.parent.name not in ("script", "style", "template")
+            for node in soup.find_all(string=lambda text: text.strip() == "地図情報はありません。")
+        )
+        if button is None and iframe is None and no_map_notice:
+            return None
         raise ValueError("詳細ページに座標がありません")
     for coordinates in sources:
         if len(coordinates) != 2:
@@ -402,11 +416,16 @@ def fetch_coordinates(session, shop):
     url = shop["detail_url"]
     try:
         soup = get_page(session, url)
-        lat, lng = parse_coordinates(soup)
+        coordinates = parse_coordinates(soup)
+        lat, lng = coordinates if coordinates is not None else (None, None)
+        shop_id = make_shop_id(shop)
         shop.update(lat=lat, lng=lng)
-        shop["id"] = make_shop_id(shop)
+        shop["id"] = shop_id
         del shop["detail_url"]
-        print(f"  {shop['name']} | {shop['machines']}台 | {lat},{lng}", flush=True)
+        if coordinates is None:
+            print(f"警告: 座標未登録（地図表示保留）: {shop['name']} / {url}", flush=True)
+        else:
+            print(f"  {shop['name']} | {shop['machines']}台 | {lat},{lng}", flush=True)
     except Exception as error:
         raise RuntimeError(f"座標取得に失敗: {shop['name']} / {url}") from error
 
@@ -427,12 +446,13 @@ def main():
         raise RuntimeError("店舗IDが重複しているため更新を中止します")
     baseline = migrate_baseline(baseline, shops)
     added, removed, machine_changed, shop_changed = diff_shops(baseline, shops)
+    missing_coordinates = [shop for shop in shops if shop["lat"] is None or shop["lng"] is None]
     # 取得・検証に成功するまでは既存ファイルに触らない。
     fetched_at = datetime.now(timezone(timedelta(hours=9))).isoformat(timespec="seconds")
     changed_date = last_changed_date(fetched_at, bool(added or removed or machine_changed or shop_changed))
     write_json(PREV, {"shops": baseline})
     write_json(LATEST, {"fetched_at": fetched_at, "last_changed_date": changed_date, "shops": shops})
-    write_summary(added, removed, machine_changed, shop_changed)
+    write_summary(added, removed, machine_changed, shop_changed, missing_coordinates)
     write_diff_json(added, removed, machine_changed, shop_changed)
     update_history(added, removed, machine_changed, shop_changed)
     print(f"完了: {len(shops)} 店舗", flush=True)
