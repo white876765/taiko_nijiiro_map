@@ -1,4 +1,56 @@
 {
+  "2026-12-02": {
+    "added": [
+      {
+        "name": "ラ・セラキッズ",
+        "address": "青森県 青森市 八重田 4-2-1　ラ・セラ東バイパスSC内",
+        "pref": "青森県",
+        "machines": 2,
+        "area": "JP-02",
+        "loc_id": "AtDm1DZELH8HO8lQKSfXHQ",
+        "id": "AtDm1DZELH8HO8lQKSfXHQ",
+        "lat": 40.827453,
+        "lng": 140.800296
+      },
+      {
+        "name": "ベネクス川崎",
+        "address": "神奈川県 川崎市川崎区 鋼管通 4-8-3",
+        "pref": "神奈川県",
+        "machines": 2,
+        "area": "JP-14",
+        "loc_id": "xF5VtyJI4KUBcZEq97NxVw",
+        "id": "xF5VtyJI4KUBcZEq97NxVw",
+        "lat": 35.512081,
+        "lng": 139.713864
+      },
+      {
+        "name": "ヨシヅヤ佐屋",
+        "address": "愛知県 愛西市 須依町前田面 95-1",
+        "pref": "愛知県",
+        "machines": 1,
+        "area": "JP-23",
+        "loc_id": "OtvI84p-x-lBLHtR3ilxhA",
+        "id": "OtvI84p-x-lBLHtR3ilxhA",
+        "lat": 35.151007,
+        "lng": 136.718006
+      }
+    ],
+    "removed": [
+      {
+        "name": "カインズ神戸西神南",
+        "address": "兵庫県 神戸市西区 井吹台西町 1-1　カインズ神戸西神南店内ゲームコーナー",
+        "pref": "兵庫県",
+        "machines": 1,
+        "area": "JP-28",
+        "loc_id": "IpdXopVrG3z0uLZx7wrcKg",
+        "id": "IpdXopVrG3z0uLZx7wrcKg",
+        "lat": 34.698883,
+        "lng": 135.028692
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-01": {
     "added": [
       {
@@ -685,11 +737,6 @@
     "machine_changed": []
   },
   "2026-11-20": {
-    "added": [],
-    "removed": [],
-    "machine_changed": []
-  },
-  "2026-11-19": {
     "added": [],
     "removed": [],
     "machine_changed": []
