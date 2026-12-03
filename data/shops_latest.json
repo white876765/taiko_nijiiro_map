@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T23:42:18+09:00",
-  "last_changed_date": "2026-12-02",
+  "fetched_at": "2026-12-04T04:09:19+09:00",
+  "last_changed_date": "2026-12-04",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -1453,6 +1453,17 @@
       "id": "PsRSzvosRWnoTNDwER3gPA",
       "lat": 40.601962,
       "lng": 141.419372
+    },
+    {
+      "name": "ゲオ青森浜館",
+      "address": "青森県 青森市 浜館 3-3-18",
+      "pref": "青森県",
+      "machines": 1,
+      "area": "JP-02",
+      "loc_id": "QGTJE77TpmtRipSV9GK9Lg",
+      "id": "QGTJE77TpmtRipSV9GK9Lg",
+      "lat": 40.807522,
+      "lng": 140.787076
     },
     {
       "name": "GiGO 弘前",
@@ -3310,8 +3321,8 @@
       "area": "JP-07",
       "loc_id": "KalclKuVpZHNZkyYjGpXtQ",
       "id": "KalclKuVpZHNZkyYjGpXtQ",
-      "lat": null,
-      "lng": null
+      "lat": 37.827165,
+      "lng": 140.508767
     },
     {
       "name": "モーリーファンタジー福島",
@@ -3576,17 +3587,6 @@
       "id": "5pBipzAfXEIsyOD1QlAhQQ",
       "lat": 36.974241,
       "lng": 140.890558
-    },
-    {
-      "name": "GiGO ヨークベニマルいわき泉",
-      "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
-      "pref": "福島県",
-      "machines": 1,
-      "area": "JP-07",
-      "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
-      "id": "q05hJzphFtBRJWOw_o4vRQ",
-      "lat": 36.953677,
-      "lng": 140.861317
     },
     {
       "name": "モーリーファンタジーベイシア白河",
@@ -3886,7 +3886,7 @@
       "lng": 140.180855
     },
     {
-      "name": "ピンクパンサー土浦",
+      "name": "ゲームメガ土浦",
       "address": "茨城県 土浦市 木田余 4585-3",
       "pref": "茨城県",
       "machines": 2,
@@ -14094,6 +14094,17 @@
       "lng": 138.463251
     },
     {
+      "name": "ベイシア更埴店あそびのくに",
+      "address": "長野県 千曲市 桜堂 西沖333-1　ベイシア更埴店内",
+      "pref": "長野県",
+      "machines": 1,
+      "area": "JP-20",
+      "loc_id": "yVLlc-403qcbd2xCHcPUMg",
+      "id": "yVLlc-403qcbd2xCHcPUMg",
+      "lat": 36.527156,
+      "lng": 138.121633
+    },
+    {
       "name": "GiGO 豊科",
       "address": "長野県 安曇野市 豊科南穂高 1115　スワンガーデン安曇野内",
       "pref": "長野県",
@@ -17493,6 +17504,17 @@
       "lng": 136.722462
     },
     {
+      "name": "NICOPAイオン伊勢",
+      "address": "三重県 伊勢市 楠部町 乙160-2　イオン伊勢店2F",
+      "pref": "三重県",
+      "machines": 2,
+      "area": "JP-24",
+      "loc_id": "ZOKFb7YDMdQx5xWPpjf9-Q",
+      "id": "ZOKFb7YDMdQx5xWPpjf9-Q",
+      "lat": 34.478305,
+      "lng": 136.731068
+    },
+    {
       "name": "バンダイバッティングドームみくも",
       "address": "三重県 松阪市 久米町 1216　バンダイワールド内",
       "pref": "三重県",
@@ -17746,17 +17768,6 @@
       "lng": 136.678
     },
     {
-      "name": "NICOPAイオン伊勢",
-      "address": "三重県 伊勢市 楠部町 乙160-2　イオン伊勢店2F",
-      "pref": "三重県",
-      "machines": 1,
-      "area": "JP-24",
-      "loc_id": "ZOKFb7YDMdQx5xWPpjf9-Q",
-      "id": "ZOKFb7YDMdQx5xWPpjf9-Q",
-      "lat": 34.478305,
-      "lng": 136.731068
-    },
-    {
       "name": "ファンタジープラザ松阪三雲",
       "address": "三重県 松阪市 市場庄町 1266-1　アピタ松阪三雲店内",
       "pref": "三重県",
@@ -17944,17 +17955,6 @@
       "lng": 135.883405
     },
     {
-      "name": "ゲームランド草津",
-      "address": "滋賀県 草津市 新浜町 300　イオンモール草津3F",
-      "pref": "滋賀県",
-      "machines": 4,
-      "area": "JP-25",
-      "loc_id": "PwRR7fvv5tLCMwCjRRNrMg",
-      "id": "PwRR7fvv5tLCMwCjRRNrMg",
-      "lat": 34.997841,
-      "lng": 135.917598
-    },
-    {
       "name": "ピエリ守山アミューズパーク",
       "address": "滋賀県 守山市 今浜町 2620-5　琵琶湖クルージングモール　ピエリ守山1F",
       "pref": "滋賀県",
@@ -17986,6 +17986,17 @@
       "id": "dY6V_8zonTZg3J1kjlsVSw",
       "lat": 35.244068,
       "lng": 136.249942
+    },
+    {
+      "name": "ゲームランド草津",
+      "address": "滋賀県 草津市 新浜町 300　イオンモール草津3F",
+      "pref": "滋賀県",
+      "machines": 3,
+      "area": "JP-25",
+      "loc_id": "PwRR7fvv5tLCMwCjRRNrMg",
+      "id": "PwRR7fvv5tLCMwCjRRNrMg",
+      "lat": 34.997841,
+      "lng": 135.917598
     },
     {
       "name": "モーリーファンタジー大津一里山",
@@ -24311,6 +24322,17 @@
       "id": "yBRB2zj92mRWtVmhYmHmzQ",
       "lat": 33.853965,
       "lng": 132.746863
+    },
+    {
+      "name": "ゲオ今治鳥生",
+      "address": "愛媛県 今治市 南鳥生町 3-1-19",
+      "pref": "愛媛県",
+      "machines": 1,
+      "area": "JP-38",
+      "loc_id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "lat": 34.052587,
+      "lng": 133.010183
     },
     {
       "name": "タイトーFステーション今治ワールドプラザ",

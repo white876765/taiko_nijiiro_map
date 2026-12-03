@@ -1,4 +1,100 @@
 {
+  "2026-12-04": {
+    "added": [
+      {
+        "name": "ゲオ青森浜館",
+        "address": "青森県 青森市 浜館 3-3-18",
+        "pref": "青森県",
+        "machines": 1,
+        "area": "JP-02",
+        "loc_id": "QGTJE77TpmtRipSV9GK9Lg",
+        "id": "QGTJE77TpmtRipSV9GK9Lg",
+        "lat": 40.807522,
+        "lng": 140.787076
+      },
+      {
+        "name": "ベイシア更埴店あそびのくに",
+        "address": "長野県 千曲市 桜堂 西沖333-1　ベイシア更埴店内",
+        "pref": "長野県",
+        "machines": 1,
+        "area": "JP-20",
+        "loc_id": "yVLlc-403qcbd2xCHcPUMg",
+        "id": "yVLlc-403qcbd2xCHcPUMg",
+        "lat": 36.527156,
+        "lng": 138.121633
+      },
+      {
+        "name": "ゲオ今治鳥生",
+        "address": "愛媛県 今治市 南鳥生町 3-1-19",
+        "pref": "愛媛県",
+        "machines": 1,
+        "area": "JP-38",
+        "loc_id": "PrkTqAjCenbWPIMKJwVQ8g",
+        "id": "PrkTqAjCenbWPIMKJwVQ8g",
+        "lat": 34.052587,
+        "lng": 133.010183
+      }
+    ],
+    "removed": [
+      {
+        "name": "GiGO ヨークベニマルいわき泉",
+        "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
+        "pref": "福島県",
+        "machines": 1,
+        "area": "JP-07",
+        "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
+        "id": "q05hJzphFtBRJWOw_o4vRQ",
+        "lat": 36.953677,
+        "lng": 140.861317
+      }
+    ],
+    "machine_changed": [
+      {
+        "id": "ZOKFb7YDMdQx5xWPpjf9-Q",
+        "name": "NICOPAイオン伊勢",
+        "pref": "三重県",
+        "before": 1,
+        "after": 2
+      },
+      {
+        "id": "PwRR7fvv5tLCMwCjRRNrMg",
+        "name": "ゲームランド草津",
+        "pref": "滋賀県",
+        "before": 4,
+        "after": 3
+      }
+    ],
+    "shop_changed": [
+      {
+        "id": "KalclKuVpZHNZkyYjGpXtQ",
+        "name": "MIRAINOイオンモール伊達",
+        "pref": "福島県",
+        "changes": {
+          "coordinates": {
+            "before": [
+              null,
+              null
+            ],
+            "after": [
+              37.827165,
+              140.508767
+            ]
+          }
+        }
+      },
+      {
+        "id": "JaUX-5pTmloYJdl7Yd6cAA",
+        "name": "ゲームメガ土浦",
+        "pref": "茨城県",
+        "changes": {
+          "name": {
+            "before": "ピンクパンサー土浦",
+            "after": "ゲームメガ土浦"
+          }
+        }
+      }
+    ]
+  },
   "2026-12-02": {
     "added": [
       {
@@ -732,11 +828,6 @@
     "machine_changed": []
   },
   "2026-11-21": {
-    "added": [],
-    "removed": [],
-    "machine_changed": []
-  },
-  "2026-11-20": {
     "added": [],
     "removed": [],
     "machine_changed": []

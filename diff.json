@@ -1,54 +1,98 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "has_update": true,
   "added": [
     {
-      "name": "ラ・セラキッズ",
-      "address": "青森県 青森市 八重田 4-2-1　ラ・セラ東バイパスSC内",
+      "name": "ゲオ青森浜館",
+      "address": "青森県 青森市 浜館 3-3-18",
       "pref": "青森県",
-      "machines": 2,
-      "area": "JP-02",
-      "loc_id": "AtDm1DZELH8HO8lQKSfXHQ",
-      "id": "AtDm1DZELH8HO8lQKSfXHQ",
-      "lat": 40.827453,
-      "lng": 140.800296
-    },
-    {
-      "name": "ベネクス川崎",
-      "address": "神奈川県 川崎市川崎区 鋼管通 4-8-3",
-      "pref": "神奈川県",
-      "machines": 2,
-      "area": "JP-14",
-      "loc_id": "xF5VtyJI4KUBcZEq97NxVw",
-      "id": "xF5VtyJI4KUBcZEq97NxVw",
-      "lat": 35.512081,
-      "lng": 139.713864
-    },
-    {
-      "name": "ヨシヅヤ佐屋",
-      "address": "愛知県 愛西市 須依町前田面 95-1",
-      "pref": "愛知県",
       "machines": 1,
-      "area": "JP-23",
-      "loc_id": "OtvI84p-x-lBLHtR3ilxhA",
-      "id": "OtvI84p-x-lBLHtR3ilxhA",
-      "lat": 35.151007,
-      "lng": 136.718006
+      "area": "JP-02",
+      "loc_id": "QGTJE77TpmtRipSV9GK9Lg",
+      "id": "QGTJE77TpmtRipSV9GK9Lg",
+      "lat": 40.807522,
+      "lng": 140.787076
+    },
+    {
+      "name": "ベイシア更埴店あそびのくに",
+      "address": "長野県 千曲市 桜堂 西沖333-1　ベイシア更埴店内",
+      "pref": "長野県",
+      "machines": 1,
+      "area": "JP-20",
+      "loc_id": "yVLlc-403qcbd2xCHcPUMg",
+      "id": "yVLlc-403qcbd2xCHcPUMg",
+      "lat": 36.527156,
+      "lng": 138.121633
+    },
+    {
+      "name": "ゲオ今治鳥生",
+      "address": "愛媛県 今治市 南鳥生町 3-1-19",
+      "pref": "愛媛県",
+      "machines": 1,
+      "area": "JP-38",
+      "loc_id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "id": "PrkTqAjCenbWPIMKJwVQ8g",
+      "lat": 34.052587,
+      "lng": 133.010183
     }
   ],
   "removed": [
     {
-      "name": "カインズ神戸西神南",
-      "address": "兵庫県 神戸市西区 井吹台西町 1-1　カインズ神戸西神南店内ゲームコーナー",
-      "pref": "兵庫県",
+      "name": "GiGO ヨークベニマルいわき泉",
+      "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
+      "pref": "福島県",
       "machines": 1,
-      "area": "JP-28",
-      "loc_id": "IpdXopVrG3z0uLZx7wrcKg",
-      "id": "IpdXopVrG3z0uLZx7wrcKg",
-      "lat": 34.698883,
-      "lng": 135.028692
+      "area": "JP-07",
+      "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
+      "id": "q05hJzphFtBRJWOw_o4vRQ",
+      "lat": 36.953677,
+      "lng": 140.861317
     }
   ],
-  "machine_changed": [],
-  "shop_changed": []
+  "machine_changed": [
+    {
+      "id": "ZOKFb7YDMdQx5xWPpjf9-Q",
+      "name": "NICOPAイオン伊勢",
+      "pref": "三重県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "PwRR7fvv5tLCMwCjRRNrMg",
+      "name": "ゲームランド草津",
+      "pref": "滋賀県",
+      "before": 4,
+      "after": 3
+    }
+  ],
+  "shop_changed": [
+    {
+      "id": "KalclKuVpZHNZkyYjGpXtQ",
+      "name": "MIRAINOイオンモール伊達",
+      "pref": "福島県",
+      "changes": {
+        "coordinates": {
+          "before": [
+            null,
+            null
+          ],
+          "after": [
+            37.827165,
+            140.508767
+          ]
+        }
+      }
+    },
+    {
+      "id": "JaUX-5pTmloYJdl7Yd6cAA",
+      "name": "ゲームメガ土浦",
+      "pref": "茨城県",
+      "changes": {
+        "name": {
+          "before": "ピンクパンサー土浦",
+          "after": "ゲームメガ土浦"
+        }
+      }
+    }
+  ]
 }
