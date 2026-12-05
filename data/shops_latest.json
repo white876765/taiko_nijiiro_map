@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-05T09:18:31+09:00",
-  "last_changed_date": "2026-12-05",
+  "fetched_at": "2026-12-06T08:33:19+09:00",
+  "last_changed_date": "2026-12-06",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -3587,6 +3587,17 @@
       "id": "5pBipzAfXEIsyOD1QlAhQQ",
       "lat": 36.974241,
       "lng": 140.890558
+    },
+    {
+      "name": "GiGO ヨークベニマルいわき泉",
+      "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
+      "pref": "福島県",
+      "machines": 1,
+      "area": "JP-07",
+      "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
+      "id": "q05hJzphFtBRJWOw_o4vRQ",
+      "lat": 36.953677,
+      "lng": 140.861317
     },
     {
       "name": "モーリーファンタジーベイシア白河",
