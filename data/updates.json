@@ -1,4 +1,90 @@
 {
+  "2026-12-05": {
+    "added": [
+      {
+        "name": "モーリーファンタジーさくら",
+        "address": "栃木県 さくら市 櫻野 1551　イオンタウンさくら　ザ・ビッグエクストラさくら店1F",
+        "pref": "栃木県",
+        "machines": 2,
+        "area": "JP-09",
+        "loc_id": "-7dm9HLmPzRsIwxfKLy3Yg",
+        "id": "-7dm9HLmPzRsIwxfKLy3Yg",
+        "lat": 36.689675,
+        "lng": 139.979119
+      },
+      {
+        "name": "ベイシア滑川モール店あそびのくに",
+        "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
+        "id": "EQc7_g2p3MyUKDjTW5VhZQ",
+        "lat": 36.059591,
+        "lng": 139.369047
+      },
+      {
+        "name": "カインズ神戸西神南",
+        "address": "兵庫県 神戸市西区 井吹台西町 1-1　カインズ神戸西神南店内ゲームコーナー",
+        "pref": "兵庫県",
+        "machines": 1,
+        "area": "JP-28",
+        "loc_id": "IpdXopVrG3z0uLZx7wrcKg",
+        "id": "IpdXopVrG3z0uLZx7wrcKg",
+        "lat": 34.698883,
+        "lng": 135.028692
+      },
+      {
+        "name": "エクシブ白浜アネックス",
+        "address": "和歌山県 西牟婁郡白浜町 才野字西山 1670-44　エクシブ白浜アネックス内ゲームコーナー",
+        "pref": "和歌山県",
+        "machines": 1,
+        "area": "JP-30",
+        "loc_id": "bhl64Uul-PnDbLNrJflVkA",
+        "id": "bhl64Uul-PnDbLNrJflVkA",
+        "lat": 33.668188,
+        "lng": 135.369163
+      }
+    ],
+    "removed": [
+      {
+        "name": "浅草花やしき",
+        "address": "東京都 台東区 浅草 2-28-1",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "lvztauTwGzvKw0_DBZXDOQ",
+        "id": "lvztauTwGzvKw0_DBZXDOQ",
+        "lat": 35.715282,
+        "lng": 139.794544
+      },
+      {
+        "name": "タロフォフォ",
+        "address": "兵庫県 西宮市 田中町 5-21",
+        "pref": "兵庫県",
+        "machines": 2,
+        "area": "JP-28",
+        "loc_id": "aQfVZ1GQSeAYMuwrTW_nSA",
+        "id": "aQfVZ1GQSeAYMuwrTW_nSA",
+        "lat": 34.736694,
+        "lng": 135.336507
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": [
+      {
+        "id": "6PfrtVKtotPQcDQmOO4FUQ",
+        "name": "クレーン横丁 極 相模原小山",
+        "pref": "神奈川県",
+        "changes": {
+          "name": {
+            "before": "モーリーファンタジー相模原小山",
+            "after": "クレーン横丁 極 相模原小山"
+          }
+        }
+      }
+    ]
+  },
   "2026-12-04": {
     "added": [
       {
@@ -823,11 +909,6 @@
     "shop_changed": []
   },
   "2026-11-22": {
-    "added": [],
-    "removed": [],
-    "machine_changed": []
-  },
-  "2026-11-21": {
     "added": [],
     "removed": [],
     "machine_changed": []
