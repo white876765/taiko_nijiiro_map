@@ -3587,6 +3587,17 @@
       "lng": 140.890558
     },
     {
+      "name": "GiGO ヨークベニマルいわき泉",
+      "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
+      "pref": "福島県",
+      "machines": 1,
+      "area": "JP-07",
+      "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
+      "id": "q05hJzphFtBRJWOw_o4vRQ",
+      "lat": 36.953677,
+      "lng": 140.861317
+    },
+    {
       "name": "モーリーファンタジーベイシア白河",
       "address": "福島県 白河市 老久保 28　ベイシア白河モール1F",
       "pref": "福島県",

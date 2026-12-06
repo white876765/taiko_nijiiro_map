@@ -1,20 +1,65 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "has_update": true,
   "added": [
     {
-      "name": "GiGO ヨークベニマルいわき泉",
-      "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
-      "pref": "福島県",
+      "name": "モールプラザ草加",
+      "address": "埼玉県 草加市 中央 1-6　モールプラザ草加内ゲームコーナー",
+      "pref": "埼玉県",
       "machines": 1,
-      "area": "JP-07",
-      "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
-      "id": "q05hJzphFtBRJWOw_o4vRQ",
-      "lat": 36.953677,
-      "lng": 140.861317
+      "area": "JP-11",
+      "loc_id": "BxKOQ83sTPNitk_FbpiYfA",
+      "id": "BxKOQ83sTPNitk_FbpiYfA",
+      "lat": 35.799719,
+      "lng": 139.593185
+    },
+    {
+      "name": "あそびばViViD豊田",
+      "address": "愛知県 豊田市 東山町 1-5-1　イオン高橋店3F",
+      "pref": "愛知県",
+      "machines": 1,
+      "area": "JP-23",
+      "loc_id": "49o3SWUUKLHRCiQnj1wyJA",
+      "id": "49o3SWUUKLHRCiQnj1wyJA",
+      "lat": 35.087931,
+      "lng": 137.18451
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "name": "イトーヨーカドーアリオ葛西",
+      "address": "東京都 江戸川区 東葛西 9-3-3　アリオ葛西",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "THjwwoLghjQKVl76GIIozw",
+      "id": "THjwwoLghjQKVl76GIIozw",
+      "lat": 35.653768,
+      "lng": 139.882249
+    },
+    {
+      "name": "イトーヨーカドー小岩",
+      "address": "東京都 江戸川区 西小岩 1-24-1",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "lat": 35.733625,
+      "lng": 139.881368
+    },
+    {
+      "name": "イトーヨーカドー甲府昭和",
+      "address": "山梨県 中巨摩郡昭和町 西条 13-1　イトーヨーカドー甲府昭和店内",
+      "pref": "山梨県",
+      "machines": 2,
+      "area": "JP-19",
+      "loc_id": "lcyCY_QMWUaN1AjJpSCSkw",
+      "id": "lcyCY_QMWUaN1AjJpSCSkw",
+      "lat": 35.639616,
+      "lng": 138.543952
+    }
+  ],
   "machine_changed": [],
   "shop_changed": []
 }

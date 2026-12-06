@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-06T08:33:19+09:00",
-  "last_changed_date": "2026-12-06",
+  "fetched_at": "2026-12-07T08:43:18+09:00",
+  "last_changed_date": "2026-12-07",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -6746,6 +6746,17 @@
       "lng": 139.58857
     },
     {
+      "name": "モールプラザ草加",
+      "address": "埼玉県 草加市 中央 1-6　モールプラザ草加内ゲームコーナー",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "BxKOQ83sTPNitk_FbpiYfA",
+      "id": "BxKOQ83sTPNitk_FbpiYfA",
+      "lat": 35.799719,
+      "lng": 139.593185
+    },
+    {
       "name": "GiGO クレーンゲームオアシス草加セーモンプラザ",
       "address": "埼玉県 草加市 清門 1-401-1　草加セーモンプラザ1F",
       "pref": "埼玉県",
@@ -10343,17 +10354,6 @@
       "lng": 139.869435
     },
     {
-      "name": "イトーヨーカドーアリオ葛西",
-      "address": "東京都 江戸川区 東葛西 9-3-3　アリオ葛西",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "THjwwoLghjQKVl76GIIozw",
-      "id": "THjwwoLghjQKVl76GIIozw",
-      "lat": 35.653768,
-      "lng": 139.882249
-    },
-    {
       "name": "NICOPA葛西",
       "address": "東京都 江戸川区 東葛西 9-3-6　島忠ホームズ葛西店1F",
       "pref": "東京都",
@@ -10363,17 +10363,6 @@
       "id": "RYxU68tj--S9fwyDQurshQ",
       "lat": 35.653822,
       "lng": 139.882741
-    },
-    {
-      "name": "イトーヨーカドー小岩",
-      "address": "東京都 江戸川区 西小岩 1-24-1",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "lat": 35.733625,
-      "lng": 139.881368
     },
     {
       "name": "NOSICA葛西",
@@ -13574,17 +13563,6 @@
       "loc_id": "vk-e7zy6pbP5SJZAGGZMfw",
       "id": "vk-e7zy6pbP5SJZAGGZMfw",
       "lat": 35.639724,
-      "lng": 138.543952
-    },
-    {
-      "name": "イトーヨーカドー甲府昭和",
-      "address": "山梨県 中巨摩郡昭和町 西条 13-1　イトーヨーカドー甲府昭和店内",
-      "pref": "山梨県",
-      "machines": 2,
-      "area": "JP-19",
-      "loc_id": "lcyCY_QMWUaN1AjJpSCSkw",
-      "id": "lcyCY_QMWUaN1AjJpSCSkw",
-      "lat": 35.639616,
       "lng": 138.543952
     },
     {
@@ -17106,6 +17084,17 @@
       "id": "eqdGKTa5ep0JrNzZU8uHrA",
       "lat": 35.056708,
       "lng": 137.140435
+    },
+    {
+      "name": "あそびばViViD豊田",
+      "address": "愛知県 豊田市 東山町 1-5-1　イオン高橋店3F",
+      "pref": "愛知県",
+      "machines": 1,
+      "area": "JP-23",
+      "loc_id": "49o3SWUUKLHRCiQnj1wyJA",
+      "id": "49o3SWUUKLHRCiQnj1wyJA",
+      "lat": 35.087931,
+      "lng": 137.18451
     },
     {
       "name": "GiGO 豊田",
