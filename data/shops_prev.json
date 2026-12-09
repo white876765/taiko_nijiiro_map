@@ -8878,17 +8878,6 @@
       "lng": 139.714862
     },
     {
-      "name": "ナンジャタウン",
-      "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-      "pref": "東京都",
-      "machines": 4,
-      "area": "JP-13",
-      "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-      "id": "TJDnDT6yPh4xqD033FLWHA",
-      "lat": 35.728734,
-      "lng": 139.720141
-    },
-    {
       "name": "タイトーステーション池袋西口",
       "address": "東京都 豊島区 西池袋 1-15-9",
       "pref": "東京都",
@@ -10097,6 +10086,17 @@
       "id": "DzJh3p3imGH09tNwqr7bMg",
       "lat": 35.703595,
       "lng": 139.751872
+    },
+    {
+      "name": "浅草花やしき",
+      "address": "東京都 台東区 浅草 2-28-1",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "lvztauTwGzvKw0_DBZXDOQ",
+      "id": "lvztauTwGzvKw0_DBZXDOQ",
+      "lat": 35.715282,
+      "lng": 139.794544
     },
     {
       "name": "GiGO オリンピック墨田文花",
@@ -27477,17 +27477,6 @@
       "id": "a7vVjzfGmCzOof85an8_3Q",
       "lat": 31.383367,
       "lng": 130.876595
-    },
-    {
-      "name": "ゲオ鹿屋",
-      "address": "鹿児島県 鹿屋市 札元 1-12-43",
-      "pref": "鹿児島県",
-      "machines": 1,
-      "area": "JP-46",
-      "loc_id": "ajYjbRCvqRZrFWdEx0uJmg",
-      "id": "ajYjbRCvqRZrFWdEx0uJmg",
-      "lat": 31.396163,
-      "lng": 130.869387
     },
     {
       "name": "namcoプラッセだいわ出水",

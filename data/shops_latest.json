@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08T14:53:27+09:00",
-  "last_changed_date": "2026-12-08",
+  "fetched_at": "2026-12-09T12:00:14+09:00",
+  "last_changed_date": "2026-12-09",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -114,7 +114,7 @@
     },
     {
       "name": "キャッツアイ新札幌",
-      "address": "北海道 札幌市厚別区 厚別東五条 1　ホーマックスーパーデポ厚別東店横",
+      "address": "北海道 札幌市厚別区 厚別東五条 1-1-10",
       "pref": "北海道",
       "machines": 3,
       "area": "JP-01",
@@ -6491,17 +6491,6 @@
       "id": "nMBtCDhtP1SMCDZfjAEWbQ",
       "lat": 35.86026,
       "lng": 139.65354
-    },
-    {
-      "name": "ゲオ東浦和",
-      "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
-      "pref": "埼玉県",
-      "machines": 1,
-      "area": "JP-11",
-      "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
-      "id": "1PMfiLdYg1bqcObl13XZgQ",
-      "lat": 35.864271,
-      "lng": 139.701877
     },
     {
       "name": "川越ボウリングセンター",
@@ -18252,17 +18241,6 @@
       "lng": 135.981653
     },
     {
-      "name": "クレーン倉庫あそびば水口",
-      "address": "滋賀県 甲賀市 水口町北泉 1-131",
-      "pref": "滋賀県",
-      "machines": 1,
-      "area": "JP-25",
-      "loc_id": "BlcJYL6zrkpSn5siIa1YQQ",
-      "id": "BlcJYL6zrkpSn5siIa1YQQ",
-      "lat": 34.984043,
-      "lng": 136.142845
-    },
-    {
       "name": "イオンタウン野洲ゲームコーナー",
       "address": "滋賀県 野洲市 乙窪 480-1　イオンタウン野洲内",
       "pref": "滋賀県",
@@ -21046,6 +21024,17 @@
       "lng": 135.36199
     },
     {
+      "name": "ライフ浜甲子園",
+      "address": "兵庫県 西宮市 甲子園九番町 11-62",
+      "pref": "兵庫県",
+      "machines": 1,
+      "area": "JP-28",
+      "loc_id": "9HJWcDMWhjQOmxnP7bDlmg",
+      "id": "9HJWcDMWhjQOmxnP7bDlmg",
+      "lat": null,
+      "lng": null
+    },
+    {
       "name": "ホテルニューアワジ",
       "address": "兵庫県 洲本市 小路谷 20　ホテルニューアワジ内ゲームコーナー",
       "pref": "兵庫県",
@@ -21176,17 +21165,6 @@
       "id": "r4aLUPZ_WBrIjQtdUmAj-A",
       "lat": 35.329403,
       "lng": 134.863647
-    },
-    {
-      "name": "淡路ワールドパークONOKORO",
-      "address": "兵庫県 淡路市 塩田新島 8-5　淡路ワールドパークONOKORO内ゲームコーナー",
-      "pref": "兵庫県",
-      "machines": 1,
-      "area": "JP-28",
-      "loc_id": "qsfsdg01IbiOuhGHrlZOVQ",
-      "id": "qsfsdg01IbiOuhGHrlZOVQ",
-      "lat": 34.439699,
-      "lng": 134.915016
     },
     {
       "name": "GiGO イオン淡路",

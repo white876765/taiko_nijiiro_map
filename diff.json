@@ -1,43 +1,66 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "has_update": true,
   "added": [
     {
-      "name": "浅草花やしき",
-      "address": "東京都 台東区 浅草 2-28-1",
-      "pref": "東京都",
+      "name": "ライフ浜甲子園",
+      "address": "兵庫県 西宮市 甲子園九番町 11-62",
+      "pref": "兵庫県",
       "machines": 1,
-      "area": "JP-13",
-      "loc_id": "lvztauTwGzvKw0_DBZXDOQ",
-      "id": "lvztauTwGzvKw0_DBZXDOQ",
-      "lat": 35.715282,
-      "lng": 139.794544
+      "area": "JP-28",
+      "loc_id": "9HJWcDMWhjQOmxnP7bDlmg",
+      "id": "9HJWcDMWhjQOmxnP7bDlmg",
+      "lat": null,
+      "lng": null
     }
   ],
   "removed": [
     {
-      "name": "ナンジャタウン",
-      "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-      "pref": "東京都",
-      "machines": 4,
-      "area": "JP-13",
-      "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-      "id": "TJDnDT6yPh4xqD033FLWHA",
-      "lat": 35.728734,
-      "lng": 139.720141
+      "name": "ゲオ東浦和",
+      "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
+      "id": "1PMfiLdYg1bqcObl13XZgQ",
+      "lat": 35.864271,
+      "lng": 139.701877
     },
     {
-      "name": "ゲオ鹿屋",
-      "address": "鹿児島県 鹿屋市 札元 1-12-43",
-      "pref": "鹿児島県",
+      "name": "クレーン倉庫あそびば水口",
+      "address": "滋賀県 甲賀市 水口町北泉 1-131",
+      "pref": "滋賀県",
       "machines": 1,
-      "area": "JP-46",
-      "loc_id": "ajYjbRCvqRZrFWdEx0uJmg",
-      "id": "ajYjbRCvqRZrFWdEx0uJmg",
-      "lat": 31.396163,
-      "lng": 130.869387
+      "area": "JP-25",
+      "loc_id": "BlcJYL6zrkpSn5siIa1YQQ",
+      "id": "BlcJYL6zrkpSn5siIa1YQQ",
+      "lat": 34.984043,
+      "lng": 136.142845
+    },
+    {
+      "name": "淡路ワールドパークONOKORO",
+      "address": "兵庫県 淡路市 塩田新島 8-5　淡路ワールドパークONOKORO内ゲームコーナー",
+      "pref": "兵庫県",
+      "machines": 1,
+      "area": "JP-28",
+      "loc_id": "qsfsdg01IbiOuhGHrlZOVQ",
+      "id": "qsfsdg01IbiOuhGHrlZOVQ",
+      "lat": 34.439699,
+      "lng": 134.915016
     }
   ],
   "machine_changed": [],
-  "shop_changed": []
+  "shop_changed": [
+    {
+      "id": "JUZEMwMT_gsRUleEjU5IVQ",
+      "name": "キャッツアイ新札幌",
+      "pref": "北海道",
+      "changes": {
+        "address": {
+          "before": "北海道 札幌市厚別区 厚別東五条 1　ホーマックスーパーデポ厚別東店横",
+          "after": "北海道 札幌市厚別区 厚別東五条 1-1-10"
+        }
+      }
+    }
+  ]
 }
