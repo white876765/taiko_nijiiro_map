@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-09T12:00:14+09:00",
-  "last_changed_date": "2026-12-09",
+  "fetched_at": "2026-12-10T16:13:13+09:00",
+  "last_changed_date": "2026-12-10",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -5569,17 +5569,6 @@
       "lng": 139.378829
     },
     {
-      "name": "GiGO イオンモール川口",
-      "address": "埼玉県 川口市 安行領根岸 3180　イオンモール川口2F",
-      "pref": "埼玉県",
-      "machines": 3,
-      "area": "JP-11",
-      "loc_id": "qgCK-f9IRThgAQghjYQK9Q",
-      "id": "qgCK-f9IRThgAQghjYQK9Q",
-      "lat": 35.837593,
-      "lng": 139.722916
-    },
-    {
       "name": "namcoエミテラス所沢",
       "address": "埼玉県 所沢市 東住吉 10　エミテラス所沢4F",
       "pref": "埼玉県",
@@ -5906,6 +5895,17 @@
       "area": "JP-11",
       "loc_id": "e_Ya5hNcKDdPbxX-7-Tl-A",
       "id": "e_Ya5hNcKDdPbxX-7-Tl-A",
+      "lat": 35.837593,
+      "lng": 139.722916
+    },
+    {
+      "name": "GiGO イオンモール川口",
+      "address": "埼玉県 川口市 安行領根岸 3180　イオンモール川口2F",
+      "pref": "埼玉県",
+      "machines": 2,
+      "area": "JP-11",
+      "loc_id": "qgCK-f9IRThgAQghjYQK9Q",
+      "id": "qgCK-f9IRThgAQghjYQK9Q",
       "lat": 35.837593,
       "lng": 139.722916
     },
@@ -10343,6 +10343,17 @@
       "lng": 139.869435
     },
     {
+      "name": "京葉アローズ 小岩倉庫",
+      "address": "東京都 江戸川区 南小岩 1-6-6",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "EVYYasdmbuVTO205cNoPiw",
+      "id": "EVYYasdmbuVTO205cNoPiw",
+      "lat": 35.729657,
+      "lng": 139.890526
+    },
+    {
       "name": "NICOPA葛西",
       "address": "東京都 江戸川区 東葛西 9-3-6　島忠ホームズ葛西店1F",
       "pref": "東京都",
@@ -12642,17 +12653,6 @@
       "lng": 137.171994
     },
     {
-      "name": "ユーズランド高岡",
-      "address": "富山県 高岡市 下伏間江 383　イオンモール高岡2F",
-      "pref": "富山県",
-      "machines": 4,
-      "area": "JP-16",
-      "loc_id": "3maJuGQ8lsSZE3MZQZg6nw",
-      "id": "3maJuGQ8lsSZE3MZQZg6nw",
-      "lat": 36.723733,
-      "lng": 137.017289
-    },
-    {
       "name": "アピナ富山南",
       "address": "富山県 富山市 堀川町 355-3　マイプラザ内",
       "pref": "富山県",
@@ -12750,6 +12750,17 @@
       "id": "rZ-nNXYwETLGjY1DS5gu9Q",
       "lat": 36.721033,
       "lng": 137.235482
+    },
+    {
+      "name": "ユーズランド高岡",
+      "address": "富山県 高岡市 下伏間江 383　イオンモール高岡2F",
+      "pref": "富山県",
+      "machines": 2,
+      "area": "JP-16",
+      "loc_id": "3maJuGQ8lsSZE3MZQZg6nw",
+      "id": "3maJuGQ8lsSZE3MZQZg6nw",
+      "lat": 36.723733,
+      "lng": 137.017289
     },
     {
       "name": "モーリーファンタジー高岡南",
@@ -16686,8 +16697,8 @@
       "area": "JP-23",
       "loc_id": "nWkROWxlQTLepNatL5T5zQ",
       "id": "nWkROWxlQTLepNatL5T5zQ",
-      "lat": null,
-      "lng": null
+      "lat": 35.110541,
+      "lng": 136.886526
     },
     {
       "name": "モーリーファンタジー名古屋茶屋",
@@ -18107,6 +18118,17 @@
       "id": "09UBqMzg3cvruP6uMMS9qQ",
       "lat": 35.114755,
       "lng": 136.197016
+    },
+    {
+      "name": "わくわくランド",
+      "address": "滋賀県 愛知郡愛荘町 愛知川 58　平和堂愛知川店内2F",
+      "pref": "滋賀県",
+      "machines": 2,
+      "area": "JP-25",
+      "loc_id": "erNUJR7JIKc37MBGuO6JkQ",
+      "id": "erNUJR7JIKc37MBGuO6JkQ",
+      "lat": null,
+      "lng": null
     },
     {
       "name": "アピナキッズパーク大津京",
@@ -19680,6 +19702,17 @@
       "id": "Fe8WLGsH1-xIDGH9-Z-98A",
       "lat": 34.659837,
       "lng": 135.501773
+    },
+    {
+      "name": "空庭温泉",
+      "address": "大阪府 大阪市港区 弁天 1-2-3",
+      "pref": "大阪府",
+      "machines": 1,
+      "area": "JP-27",
+      "loc_id": "hUfhja13PuXfLVhC-P8L0w",
+      "id": "hUfhja13PuXfLVhC-P8L0w",
+      "lat": 34.670453,
+      "lng": 135.459879
     },
     {
       "name": "ゲームポイントシャトーEX",
