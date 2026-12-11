@@ -1,63 +1,85 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "has_update": true,
   "added": [
     {
-      "name": "京葉アローズ 小岩倉庫",
-      "address": "東京都 江戸川区 南小岩 1-6-6",
-      "pref": "東京都",
+      "name": "モーリーファンタジー佐原東",
+      "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
+      "pref": "茨城県",
       "machines": 1,
-      "area": "JP-13",
-      "loc_id": "EVYYasdmbuVTO205cNoPiw",
-      "id": "EVYYasdmbuVTO205cNoPiw",
-      "lat": 35.729657,
-      "lng": 139.890526
+      "area": "JP-08",
+      "loc_id": "QF1_-d-VJG6_02tSguzTmw",
+      "id": "QF1_-d-VJG6_02tSguzTmw",
+      "lat": 35.91754,
+      "lng": 140.488984
     },
     {
-      "name": "わくわくランド",
-      "address": "滋賀県 愛知郡愛荘町 愛知川 58　平和堂愛知川店内2F",
-      "pref": "滋賀県",
-      "machines": 2,
-      "area": "JP-25",
-      "loc_id": "erNUJR7JIKc37MBGuO6JkQ",
-      "id": "erNUJR7JIKc37MBGuO6JkQ",
-      "lat": null,
-      "lng": null
-    },
-    {
-      "name": "空庭温泉",
-      "address": "大阪府 大阪市港区 弁天 1-2-3",
-      "pref": "大阪府",
+      "name": "ゲオ東浦和",
+      "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
+      "pref": "埼玉県",
       "machines": 1,
-      "area": "JP-27",
-      "loc_id": "hUfhja13PuXfLVhC-P8L0w",
-      "id": "hUfhja13PuXfLVhC-P8L0w",
-      "lat": 34.670453,
-      "lng": 135.459879
+      "area": "JP-11",
+      "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
+      "id": "1PMfiLdYg1bqcObl13XZgQ",
+      "lat": 35.864271,
+      "lng": 139.701877
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "name": "山田レジャーセンター",
+      "address": "岩手県 下閉伊郡山田町 川向町 5-11　白土ビル1F",
+      "pref": "岩手県",
+      "machines": 1,
+      "area": "JP-03",
+      "loc_id": "sSw0hC0OSY8E_6zRdSU4JQ",
+      "id": "sSw0hC0OSY8E_6zRdSU4JQ",
+      "lat": 39.464901,
+      "lng": 141.950783
+    }
+  ],
   "machine_changed": [
     {
-      "id": "qgCK-f9IRThgAQghjYQK9Q",
-      "name": "GiGO イオンモール川口",
+      "id": "tsiNU4QZ2WKuZci4VqlNYg",
+      "name": "ユーズランド大河原",
+      "pref": "宮城県",
+      "before": 1,
+      "after": 3
+    },
+    {
+      "id": "qnFFLlmNIN0NMyj5qQeU4Q",
+      "name": "PALO熊谷",
       "pref": "埼玉県",
       "before": 3,
       "after": 2
     },
     {
-      "id": "3maJuGQ8lsSZE3MZQZg6nw",
-      "name": "ユーズランド高岡",
-      "pref": "富山県",
-      "before": 4,
+      "id": "f01_e6fG278Mvt73t3t3wg",
+      "name": "モーリーファンタジー飯田アップルロード",
+      "pref": "長野県",
+      "before": 1,
       "after": 2
+    },
+    {
+      "id": "yBRB2zj92mRWtVmhYmHmzQ",
+      "name": "タイトーステーション衣山",
+      "pref": "愛媛県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "9_9fZnMNNNDBncfhUgslyA",
+      "name": "タイトーステーションセントシティ小倉",
+      "pref": "福岡県",
+      "before": 2,
+      "after": 1
     }
   ],
   "shop_changed": [
     {
-      "id": "nWkROWxlQTLepNatL5T5zQ",
-      "name": "ゲームゾーン東海通",
-      "pref": "愛知県",
+      "id": "fGXc-6y64A42sWuRu4-0UA",
+      "name": "アピナラパークいわき",
+      "pref": "福島県",
       "changes": {
         "coordinates": {
           "before": [
@@ -65,8 +87,25 @@
             null
           ],
           "after": [
-            35.110541,
-            136.886526
+            37.012865,
+            140.916797
+          ]
+        }
+      }
+    },
+    {
+      "id": "6rUq1VCENi7vOvBVR8EjKw",
+      "name": "NICOPA幕張",
+      "pref": "千葉県",
+      "changes": {
+        "coordinates": {
+          "before": [
+            null,
+            null
+          ],
+          "after": [
+            35.66074,
+            140.021487
           ]
         }
       }

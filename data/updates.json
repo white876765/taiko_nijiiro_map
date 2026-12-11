@@ -1,4 +1,116 @@
 {
+  "2026-12-11": {
+    "added": [
+      {
+        "name": "モーリーファンタジー佐原東",
+        "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
+        "pref": "茨城県",
+        "machines": 1,
+        "area": "JP-08",
+        "loc_id": "QF1_-d-VJG6_02tSguzTmw",
+        "id": "QF1_-d-VJG6_02tSguzTmw",
+        "lat": 35.91754,
+        "lng": 140.488984
+      },
+      {
+        "name": "ゲオ東浦和",
+        "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
+        "id": "1PMfiLdYg1bqcObl13XZgQ",
+        "lat": 35.864271,
+        "lng": 139.701877
+      }
+    ],
+    "removed": [
+      {
+        "name": "山田レジャーセンター",
+        "address": "岩手県 下閉伊郡山田町 川向町 5-11　白土ビル1F",
+        "pref": "岩手県",
+        "machines": 1,
+        "area": "JP-03",
+        "loc_id": "sSw0hC0OSY8E_6zRdSU4JQ",
+        "id": "sSw0hC0OSY8E_6zRdSU4JQ",
+        "lat": 39.464901,
+        "lng": 141.950783
+      }
+    ],
+    "machine_changed": [
+      {
+        "id": "tsiNU4QZ2WKuZci4VqlNYg",
+        "name": "ユーズランド大河原",
+        "pref": "宮城県",
+        "before": 1,
+        "after": 3
+      },
+      {
+        "id": "qnFFLlmNIN0NMyj5qQeU4Q",
+        "name": "PALO熊谷",
+        "pref": "埼玉県",
+        "before": 3,
+        "after": 2
+      },
+      {
+        "id": "f01_e6fG278Mvt73t3t3wg",
+        "name": "モーリーファンタジー飯田アップルロード",
+        "pref": "長野県",
+        "before": 1,
+        "after": 2
+      },
+      {
+        "id": "yBRB2zj92mRWtVmhYmHmzQ",
+        "name": "タイトーステーション衣山",
+        "pref": "愛媛県",
+        "before": 1,
+        "after": 2
+      },
+      {
+        "id": "9_9fZnMNNNDBncfhUgslyA",
+        "name": "タイトーステーションセントシティ小倉",
+        "pref": "福岡県",
+        "before": 2,
+        "after": 1
+      }
+    ],
+    "shop_changed": [
+      {
+        "id": "fGXc-6y64A42sWuRu4-0UA",
+        "name": "アピナラパークいわき",
+        "pref": "福島県",
+        "changes": {
+          "coordinates": {
+            "before": [
+              null,
+              null
+            ],
+            "after": [
+              37.012865,
+              140.916797
+            ]
+          }
+        }
+      },
+      {
+        "id": "6rUq1VCENi7vOvBVR8EjKw",
+        "name": "NICOPA幕張",
+        "pref": "千葉県",
+        "changes": {
+          "coordinates": {
+            "before": [
+              null,
+              null
+            ],
+            "after": [
+              35.66074,
+              140.021487
+            ]
+          }
+        }
+      }
+    ]
+  },
   "2026-12-10": {
     "added": [
       {
@@ -339,102 +451,6 @@
           "name": {
             "before": "モーリーファンタジー相模原小山",
             "after": "クレーン横丁 極 相模原小山"
-          }
-        }
-      }
-    ]
-  },
-  "2026-12-04": {
-    "added": [
-      {
-        "name": "ゲオ青森浜館",
-        "address": "青森県 青森市 浜館 3-3-18",
-        "pref": "青森県",
-        "machines": 1,
-        "area": "JP-02",
-        "loc_id": "QGTJE77TpmtRipSV9GK9Lg",
-        "id": "QGTJE77TpmtRipSV9GK9Lg",
-        "lat": 40.807522,
-        "lng": 140.787076
-      },
-      {
-        "name": "ベイシア更埴店あそびのくに",
-        "address": "長野県 千曲市 桜堂 西沖333-1　ベイシア更埴店内",
-        "pref": "長野県",
-        "machines": 1,
-        "area": "JP-20",
-        "loc_id": "yVLlc-403qcbd2xCHcPUMg",
-        "id": "yVLlc-403qcbd2xCHcPUMg",
-        "lat": 36.527156,
-        "lng": 138.121633
-      },
-      {
-        "name": "ゲオ今治鳥生",
-        "address": "愛媛県 今治市 南鳥生町 3-1-19",
-        "pref": "愛媛県",
-        "machines": 1,
-        "area": "JP-38",
-        "loc_id": "PrkTqAjCenbWPIMKJwVQ8g",
-        "id": "PrkTqAjCenbWPIMKJwVQ8g",
-        "lat": 34.052587,
-        "lng": 133.010183
-      }
-    ],
-    "removed": [
-      {
-        "name": "GiGO ヨークベニマルいわき泉",
-        "address": "福島県 いわき市 泉町滝尻 3-12-26　ヨークベニマルいわき泉店内",
-        "pref": "福島県",
-        "machines": 1,
-        "area": "JP-07",
-        "loc_id": "q05hJzphFtBRJWOw_o4vRQ",
-        "id": "q05hJzphFtBRJWOw_o4vRQ",
-        "lat": 36.953677,
-        "lng": 140.861317
-      }
-    ],
-    "machine_changed": [
-      {
-        "id": "ZOKFb7YDMdQx5xWPpjf9-Q",
-        "name": "NICOPAイオン伊勢",
-        "pref": "三重県",
-        "before": 1,
-        "after": 2
-      },
-      {
-        "id": "PwRR7fvv5tLCMwCjRRNrMg",
-        "name": "ゲームランド草津",
-        "pref": "滋賀県",
-        "before": 4,
-        "after": 3
-      }
-    ],
-    "shop_changed": [
-      {
-        "id": "KalclKuVpZHNZkyYjGpXtQ",
-        "name": "MIRAINOイオンモール伊達",
-        "pref": "福島県",
-        "changes": {
-          "coordinates": {
-            "before": [
-              null,
-              null
-            ],
-            "after": [
-              37.827165,
-              140.508767
-            ]
-          }
-        }
-      },
-      {
-        "id": "JaUX-5pTmloYJdl7Yd6cAA",
-        "name": "ゲームメガ土浦",
-        "pref": "茨城県",
-        "changes": {
-          "name": {
-            "before": "ピンクパンサー土浦",
-            "after": "ゲームメガ土浦"
           }
         }
       }
