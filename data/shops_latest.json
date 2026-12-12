@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-11T17:45:09+09:00",
-  "last_changed_date": "2026-12-11",
+  "fetched_at": "2026-12-12T18:02:11+09:00",
+  "last_changed_date": "2026-12-12",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -1574,17 +1574,6 @@
       "id": "nLk0daZRWahnR4npRIPJsg",
       "lat": 41.29291,
       "lng": 141.207841
-    },
-    {
-      "name": "ゲームランドつがる柏",
-      "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
-      "pref": "青森県",
-      "machines": 1,
-      "area": "JP-02",
-      "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
-      "id": "Y5vRfIhq_cnJiO5cMj95pg",
-      "lat": 40.802632,
-      "lng": 140.416655
     },
     {
       "name": "モーリーファンタジー平賀",
@@ -8229,17 +8218,6 @@
       "id": "0OEQtYUNclrH8CYHlDTBow",
       "lat": 35.381958,
       "lng": 139.941923
-    },
-    {
-      "name": "モーリーファンタジー木更津",
-      "address": "千葉県 木更津市 築地 1-4　イオンモール木更津　イオン木更津店2F",
-      "pref": "千葉県",
-      "machines": 1,
-      "area": "JP-12",
-      "loc_id": "vH0iYs8innEyGpAKaDmVqg",
-      "id": "vH0iYs8innEyGpAKaDmVqg",
-      "lat": 35.366073,
-      "lng": 139.908342
     },
     {
       "name": "アミュージアム茂原",
@@ -21695,17 +21673,6 @@
       "lng": 135.988008
     },
     {
-      "name": "エクシブ白浜アネックス",
-      "address": "和歌山県 西牟婁郡白浜町 才野字西山 1670-44　エクシブ白浜アネックス内ゲームコーナー",
-      "pref": "和歌山県",
-      "machines": 1,
-      "area": "JP-30",
-      "loc_id": "bhl64Uul-PnDbLNrJflVkA",
-      "id": "bhl64Uul-PnDbLNrJflVkA",
-      "lat": 33.668188,
-      "lng": 135.369163
-    },
-    {
       "name": "namcoイオンモール鳥取北",
       "address": "鳥取県 鳥取市 晩稲 348　イオンモール鳥取北2F",
       "pref": "鳥取県",
@@ -27952,17 +27919,6 @@
       "id": "DuJdE7b_npU5kXGrH_7YZA",
       "lat": 26.317208,
       "lng": 127.75714
-    },
-    {
-      "name": "モーリーファンタジー北谷",
-      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-      "pref": "沖縄県",
-      "machines": 1,
-      "area": "JP-47",
-      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-      "id": "hHRjavqRUh4o28H5n_EOYA",
-      "lat": 26.314382,
-      "lng": 127.75715
     },
     {
       "name": "沖縄西原あそびタウン",

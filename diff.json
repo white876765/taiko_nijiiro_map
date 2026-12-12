@@ -1,114 +1,53 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "has_update": true,
-  "added": [
-    {
-      "name": "モーリーファンタジー佐原東",
-      "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
-      "pref": "茨城県",
-      "machines": 1,
-      "area": "JP-08",
-      "loc_id": "QF1_-d-VJG6_02tSguzTmw",
-      "id": "QF1_-d-VJG6_02tSguzTmw",
-      "lat": 35.91754,
-      "lng": 140.488984
-    },
-    {
-      "name": "ゲオ東浦和",
-      "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
-      "pref": "埼玉県",
-      "machines": 1,
-      "area": "JP-11",
-      "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
-      "id": "1PMfiLdYg1bqcObl13XZgQ",
-      "lat": 35.864271,
-      "lng": 139.701877
-    }
-  ],
+  "added": [],
   "removed": [
     {
-      "name": "山田レジャーセンター",
-      "address": "岩手県 下閉伊郡山田町 川向町 5-11　白土ビル1F",
-      "pref": "岩手県",
+      "name": "ゲームランドつがる柏",
+      "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
+      "pref": "青森県",
       "machines": 1,
-      "area": "JP-03",
-      "loc_id": "sSw0hC0OSY8E_6zRdSU4JQ",
-      "id": "sSw0hC0OSY8E_6zRdSU4JQ",
-      "lat": 39.464901,
-      "lng": 141.950783
-    }
-  ],
-  "machine_changed": [
-    {
-      "id": "tsiNU4QZ2WKuZci4VqlNYg",
-      "name": "ユーズランド大河原",
-      "pref": "宮城県",
-      "before": 1,
-      "after": 3
+      "area": "JP-02",
+      "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
+      "id": "Y5vRfIhq_cnJiO5cMj95pg",
+      "lat": 40.802632,
+      "lng": 140.416655
     },
     {
-      "id": "qnFFLlmNIN0NMyj5qQeU4Q",
-      "name": "PALO熊谷",
-      "pref": "埼玉県",
-      "before": 3,
-      "after": 2
-    },
-    {
-      "id": "f01_e6fG278Mvt73t3t3wg",
-      "name": "モーリーファンタジー飯田アップルロード",
-      "pref": "長野県",
-      "before": 1,
-      "after": 2
-    },
-    {
-      "id": "yBRB2zj92mRWtVmhYmHmzQ",
-      "name": "タイトーステーション衣山",
-      "pref": "愛媛県",
-      "before": 1,
-      "after": 2
-    },
-    {
-      "id": "9_9fZnMNNNDBncfhUgslyA",
-      "name": "タイトーステーションセントシティ小倉",
-      "pref": "福岡県",
-      "before": 2,
-      "after": 1
-    }
-  ],
-  "shop_changed": [
-    {
-      "id": "fGXc-6y64A42sWuRu4-0UA",
-      "name": "アピナラパークいわき",
-      "pref": "福島県",
-      "changes": {
-        "coordinates": {
-          "before": [
-            null,
-            null
-          ],
-          "after": [
-            37.012865,
-            140.916797
-          ]
-        }
-      }
-    },
-    {
-      "id": "6rUq1VCENi7vOvBVR8EjKw",
-      "name": "NICOPA幕張",
+      "name": "モーリーファンタジー木更津",
+      "address": "千葉県 木更津市 築地 1-4　イオンモール木更津　イオン木更津店2F",
       "pref": "千葉県",
-      "changes": {
-        "coordinates": {
-          "before": [
-            null,
-            null
-          ],
-          "after": [
-            35.66074,
-            140.021487
-          ]
-        }
-      }
+      "machines": 1,
+      "area": "JP-12",
+      "loc_id": "vH0iYs8innEyGpAKaDmVqg",
+      "id": "vH0iYs8innEyGpAKaDmVqg",
+      "lat": 35.366073,
+      "lng": 139.908342
+    },
+    {
+      "name": "エクシブ白浜アネックス",
+      "address": "和歌山県 西牟婁郡白浜町 才野字西山 1670-44　エクシブ白浜アネックス内ゲームコーナー",
+      "pref": "和歌山県",
+      "machines": 1,
+      "area": "JP-30",
+      "loc_id": "bhl64Uul-PnDbLNrJflVkA",
+      "id": "bhl64Uul-PnDbLNrJflVkA",
+      "lat": 33.668188,
+      "lng": 135.369163
+    },
+    {
+      "name": "モーリーファンタジー北谷",
+      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
+      "pref": "沖縄県",
+      "machines": 1,
+      "area": "JP-47",
+      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
+      "id": "hHRjavqRUh4o28H5n_EOYA",
+      "lat": 26.314382,
+      "lng": 127.75715
     }
-  ]
+  ],
+  "machine_changed": [],
+  "shop_changed": []
 }

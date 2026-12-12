@@ -1970,17 +1970,6 @@
       "lng": 141.10125
     },
     {
-      "name": "山田レジャーセンター",
-      "address": "岩手県 下閉伊郡山田町 川向町 5-11　白土ビル1F",
-      "pref": "岩手県",
-      "machines": 1,
-      "area": "JP-03",
-      "loc_id": "sSw0hC0OSY8E_6zRdSU4JQ",
-      "id": "sSw0hC0OSY8E_6zRdSU4JQ",
-      "lat": 39.464901,
-      "lng": 141.950783
-    },
-    {
       "name": "イコオショッピングセンター",
       "address": "岩手県 二戸郡一戸町 一戸 砂森123−1　イコオSC内ゲームコーナー",
       "pref": "岩手県",
@@ -2089,6 +2078,17 @@
       "id": "rmYNsVg3O8LwrlVd4gPumQ",
       "lat": 38.264135,
       "lng": 140.871162
+    },
+    {
+      "name": "ユーズランド大河原",
+      "address": "宮城県 柴田郡大河原町 小島 2-1　フォルテくらし館2F",
+      "pref": "宮城県",
+      "machines": 3,
+      "area": "JP-04",
+      "loc_id": "tsiNU4QZ2WKuZci4VqlNYg",
+      "id": "tsiNU4QZ2WKuZci4VqlNYg",
+      "lat": 38.065614,
+      "lng": 140.737389
     },
     {
       "name": "タイトーステーション仙台ベガロポリス",
@@ -2573,17 +2573,6 @@
       "id": "uam6uvlBge7iNz0jyMIa4A",
       "lat": 38.364674,
       "lng": 140.875172
-    },
-    {
-      "name": "ユーズランド大河原",
-      "address": "宮城県 柴田郡大河原町 小島 2-1　フォルテくらし館2F",
-      "pref": "宮城県",
-      "machines": 1,
-      "area": "JP-04",
-      "loc_id": "tsiNU4QZ2WKuZci4VqlNYg",
-      "id": "tsiNU4QZ2WKuZci4VqlNYg",
-      "lat": 38.065614,
-      "lng": 140.737389
     },
     {
       "name": "アミューズメントパーク・サムワン",
@@ -3407,8 +3396,8 @@
       "area": "JP-07",
       "loc_id": "fGXc-6y64A42sWuRu4-0UA",
       "id": "fGXc-6y64A42sWuRu4-0UA",
-      "lat": null,
-      "lng": null
+      "lat": 37.012865,
+      "lng": 140.916797
     },
     {
       "name": "アピナいわき",
@@ -4300,6 +4289,17 @@
       "id": "CVPpPlVbhAjXVBNHxrS2iw",
       "lat": 35.959175,
       "lng": 140.315908
+    },
+    {
+      "name": "モーリーファンタジー佐原東",
+      "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
+      "pref": "茨城県",
+      "machines": 1,
+      "area": "JP-08",
+      "loc_id": "QF1_-d-VJG6_02tSguzTmw",
+      "id": "QF1_-d-VJG6_02tSguzTmw",
+      "lat": 35.91754,
+      "lng": 140.488984
     },
     {
       "name": "ベイシア玉造",
@@ -5556,17 +5556,6 @@
       "lng": 139.731012
     },
     {
-      "name": "PALO熊谷",
-      "address": "埼玉県 熊谷市 本石 2-135　イオン熊谷店3F",
-      "pref": "埼玉県",
-      "machines": 3,
-      "area": "JP-11",
-      "loc_id": "qnFFLlmNIN0NMyj5qQeU4Q",
-      "id": "qnFFLlmNIN0NMyj5qQeU4Q",
-      "lat": 36.145371,
-      "lng": 139.378829
-    },
-    {
       "name": "namcoエミテラス所沢",
       "address": "埼玉県 所沢市 東住吉 10　エミテラス所沢4F",
       "pref": "埼玉県",
@@ -5840,6 +5829,17 @@
       "id": "_kK2kAvNQYexS6DWIgEt0Q",
       "lat": 35.909061,
       "lng": 139.482915
+    },
+    {
+      "name": "PALO熊谷",
+      "address": "埼玉県 熊谷市 本石 2-135　イオン熊谷店3F",
+      "pref": "埼玉県",
+      "machines": 2,
+      "area": "JP-11",
+      "loc_id": "qnFFLlmNIN0NMyj5qQeU4Q",
+      "id": "qnFFLlmNIN0NMyj5qQeU4Q",
+      "lat": 36.145371,
+      "lng": 139.378829
     },
     {
       "name": "ソユーゲームフィールド熊谷",
@@ -6489,6 +6489,17 @@
       "id": "nMBtCDhtP1SMCDZfjAEWbQ",
       "lat": 35.86026,
       "lng": 139.65354
+    },
+    {
+      "name": "ゲオ東浦和",
+      "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
+      "id": "1PMfiLdYg1bqcObl13XZgQ",
+      "lat": 35.864271,
+      "lng": 139.701877
     },
     {
       "name": "川越ボウリングセンター",
@@ -8335,8 +8346,8 @@
       "area": "JP-12",
       "loc_id": "6rUq1VCENi7vOvBVR8EjKw",
       "id": "6rUq1VCENi7vOvBVR8EjKw",
-      "lat": null,
-      "lng": null
+      "lat": 35.66074,
+      "lng": 140.021487
     },
     {
       "name": "GiGO 柏",
@@ -13850,6 +13861,17 @@
       "lng": 137.859701
     },
     {
+      "name": "モーリーファンタジー飯田アップルロード",
+      "address": "長野県 飯田市 鼎一色 456　イオン飯田アップルロード店2F",
+      "pref": "長野県",
+      "machines": 2,
+      "area": "JP-20",
+      "loc_id": "f01_e6fG278Mvt73t3t3wg",
+      "id": "f01_e6fG278Mvt73t3t3wg",
+      "lat": 35.500687,
+      "lng": 137.816652
+    },
+    {
       "name": "アピタ飯田店ゲームコーナー",
       "address": "長野県 飯田市 鼎名古熊 2461　アピタ飯田店2F",
       "pref": "長野県",
@@ -13980,17 +14002,6 @@
       "id": "IIpjZrtK4V7u2nLU6bk67Q",
       "lat": 35.523325,
       "lng": 137.850766
-    },
-    {
-      "name": "モーリーファンタジー飯田アップルロード",
-      "address": "長野県 飯田市 鼎一色 456　イオン飯田アップルロード店2F",
-      "pref": "長野県",
-      "machines": 1,
-      "area": "JP-20",
-      "loc_id": "f01_e6fG278Mvt73t3t3wg",
-      "id": "f01_e6fG278Mvt73t3t3wg",
-      "lat": 35.500687,
-      "lng": 137.816652
     },
     {
       "name": "ゲオ須坂",
@@ -24168,6 +24179,17 @@
       "lng": 132.74519
     },
     {
+      "name": "タイトーステーション衣山",
+      "address": "愛媛県 松山市 衣山 1-188　パルティ・フジ衣山内",
+      "pref": "愛媛県",
+      "machines": 2,
+      "area": "JP-38",
+      "loc_id": "yBRB2zj92mRWtVmhYmHmzQ",
+      "id": "yBRB2zj92mRWtVmhYmHmzQ",
+      "lat": 33.853965,
+      "lng": 132.746863
+    },
+    {
       "name": "バンバン衣山",
       "address": "愛媛県 松山市 衣山 1-248-1",
       "pref": "愛媛県",
@@ -24342,17 +24364,6 @@
       "id": "wDECWUgeJLaTACeroqc2XA",
       "lat": 33.812964,
       "lng": 132.777772
-    },
-    {
-      "name": "タイトーステーション衣山",
-      "address": "愛媛県 松山市 衣山 1-188　パルティ・フジ衣山内",
-      "pref": "愛媛県",
-      "machines": 1,
-      "area": "JP-38",
-      "loc_id": "yBRB2zj92mRWtVmhYmHmzQ",
-      "id": "yBRB2zj92mRWtVmhYmHmzQ",
-      "lat": 33.853965,
-      "lng": 132.746863
     },
     {
       "name": "ゲオ今治鳥生",
@@ -24859,17 +24870,6 @@
       "id": "rAgZWRwqnii9csOQNyvGTQ",
       "lat": 33.865684,
       "lng": 130.756063
-    },
-    {
-      "name": "タイトーステーションセントシティ小倉",
-      "address": "福岡県 北九州市小倉北区 京町 3-1-1　セントシティ小倉内",
-      "pref": "福岡県",
-      "machines": 2,
-      "area": "JP-40",
-      "loc_id": "9_9fZnMNNNDBncfhUgslyA",
-      "id": "9_9fZnMNNNDBncfhUgslyA",
-      "lat": 33.885063,
-      "lng": 130.882756
     },
     {
       "name": "タイトーステーションリバーウォーク",
@@ -25431,6 +25431,17 @@
       "id": "JuzBcnAY85c7RAf2-RcLEw",
       "lat": 33.877455,
       "lng": 130.887214
+    },
+    {
+      "name": "タイトーステーションセントシティ小倉",
+      "address": "福岡県 北九州市小倉北区 京町 3-1-1　セントシティ小倉内",
+      "pref": "福岡県",
+      "machines": 1,
+      "area": "JP-40",
+      "loc_id": "9_9fZnMNNNDBncfhUgslyA",
+      "id": "9_9fZnMNNNDBncfhUgslyA",
+      "lat": 33.885063,
+      "lng": 130.882756
     },
     {
       "name": "StyleB小倉パークボウル",
