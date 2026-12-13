@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-12T18:02:11+09:00",
-  "last_changed_date": "2026-12-12",
+  "fetched_at": "2026-12-13T16:09:39+09:00",
+  "last_changed_date": "2026-12-13",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -2531,6 +2531,17 @@
       "id": "Im6Xv3rgaFicg7IcdocDJg",
       "lat": 38.748914,
       "lng": 141.06817
+    },
+    {
+      "name": "ソユーゲームフィールド矢本",
+      "address": "宮城県 東松島市 小松 字上浮足43　イオンタウン矢本",
+      "pref": "宮城県",
+      "machines": 1,
+      "area": "JP-04",
+      "loc_id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "lat": 38.425195,
+      "lng": 141.202975
     },
     {
       "name": "ソユーゲームフィールド古川",
@@ -8218,6 +8229,17 @@
       "id": "0OEQtYUNclrH8CYHlDTBow",
       "lat": 35.381958,
       "lng": 139.941923
+    },
+    {
+      "name": "モーリーファンタジー木更津",
+      "address": "千葉県 木更津市 築地 1-4　イオンモール木更津　イオン木更津店2F",
+      "pref": "千葉県",
+      "machines": 1,
+      "area": "JP-12",
+      "loc_id": "vH0iYs8innEyGpAKaDmVqg",
+      "id": "vH0iYs8innEyGpAKaDmVqg",
+      "lat": 35.366073,
+      "lng": 139.908342
     },
     {
       "name": "アミュージアム茂原",
@@ -17700,17 +17722,6 @@
       "id": "xc83tsCzROryj0xpL5zLvw",
       "lat": 34.736774,
       "lng": 136.518339
-    },
-    {
-      "name": "UP・DOスポーツスタジアム津",
-      "address": "三重県 津市 神戸 203-13",
-      "pref": "三重県",
-      "machines": 1,
-      "area": "JP-24",
-      "loc_id": "NB4O_qlvpY6Mnr5Z8XKrhg",
-      "id": "NB4O_qlvpY6Mnr5Z8XKrhg",
-      "lat": 34.71616,
-      "lng": 136.486693
     },
     {
       "name": "モーリーファンタジー津南",
@@ -27468,6 +27479,17 @@
       "id": "a7vVjzfGmCzOof85an8_3Q",
       "lat": 31.383367,
       "lng": 130.876595
+    },
+    {
+      "name": "ゲオ鹿屋",
+      "address": "鹿児島県 鹿屋市 札元 1-12-43",
+      "pref": "鹿児島県",
+      "machines": 1,
+      "area": "JP-46",
+      "loc_id": "ajYjbRCvqRZrFWdEx0uJmg",
+      "id": "ajYjbRCvqRZrFWdEx0uJmg",
+      "lat": 31.396163,
+      "lng": 130.869387
     },
     {
       "name": "namcoプラッセだいわ出水",

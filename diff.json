@@ -1,18 +1,17 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "has_update": true,
-  "added": [],
-  "removed": [
+  "added": [
     {
-      "name": "ゲームランドつがる柏",
-      "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
-      "pref": "青森県",
+      "name": "ソユーゲームフィールド矢本",
+      "address": "宮城県 東松島市 小松 字上浮足43　イオンタウン矢本",
+      "pref": "宮城県",
       "machines": 1,
-      "area": "JP-02",
-      "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
-      "id": "Y5vRfIhq_cnJiO5cMj95pg",
-      "lat": 40.802632,
-      "lng": 140.416655
+      "area": "JP-04",
+      "loc_id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "id": "JJ5KFYMC0mYpUiInHc_0WA",
+      "lat": 38.425195,
+      "lng": 141.202975
     },
     {
       "name": "モーリーファンタジー木更津",
@@ -26,26 +25,28 @@
       "lng": 139.908342
     },
     {
-      "name": "エクシブ白浜アネックス",
-      "address": "和歌山県 西牟婁郡白浜町 才野字西山 1670-44　エクシブ白浜アネックス内ゲームコーナー",
-      "pref": "和歌山県",
+      "name": "ゲオ鹿屋",
+      "address": "鹿児島県 鹿屋市 札元 1-12-43",
+      "pref": "鹿児島県",
       "machines": 1,
-      "area": "JP-30",
-      "loc_id": "bhl64Uul-PnDbLNrJflVkA",
-      "id": "bhl64Uul-PnDbLNrJflVkA",
-      "lat": 33.668188,
-      "lng": 135.369163
-    },
+      "area": "JP-46",
+      "loc_id": "ajYjbRCvqRZrFWdEx0uJmg",
+      "id": "ajYjbRCvqRZrFWdEx0uJmg",
+      "lat": 31.396163,
+      "lng": 130.869387
+    }
+  ],
+  "removed": [
     {
-      "name": "モーリーファンタジー北谷",
-      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-      "pref": "沖縄県",
+      "name": "UP・DOスポーツスタジアム津",
+      "address": "三重県 津市 神戸 203-13",
+      "pref": "三重県",
       "machines": 1,
-      "area": "JP-47",
-      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-      "id": "hHRjavqRUh4o28H5n_EOYA",
-      "lat": 26.314382,
-      "lng": 127.75715
+      "area": "JP-24",
+      "loc_id": "NB4O_qlvpY6Mnr5Z8XKrhg",
+      "id": "NB4O_qlvpY6Mnr5Z8XKrhg",
+      "lat": 34.71616,
+      "lng": 136.486693
     }
   ],
   "machine_changed": [],
