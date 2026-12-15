@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-14T16:17:17+09:00",
-  "last_changed_date": "2026-12-14",
+  "fetched_at": "2026-12-15T22:32:59+09:00",
+  "last_changed_date": "2026-12-15",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -6823,17 +6823,6 @@
       "lng": 139.549083
     },
     {
-      "name": "ラ・ヴィーニュ新座",
-      "address": "埼玉県 新座市 野火止 5-2-60",
-      "pref": "埼玉県",
-      "machines": 1,
-      "area": "JP-11",
-      "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
-      "id": "eBapEQpPaPIFPGfF6cXo3w",
-      "lat": 35.803173,
-      "lng": 139.556962
-    },
-    {
       "name": "スイーツファンタジーパックン桶川",
       "address": "埼玉県 桶川市 下日出谷東 2-15-1　ベニバナウォーク桶川2F",
       "pref": "埼玉県",
@@ -8880,6 +8869,17 @@
       "lng": 139.714862
     },
     {
+      "name": "ナンジャタウン",
+      "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
+      "pref": "東京都",
+      "machines": 4,
+      "area": "JP-13",
+      "loc_id": "TJDnDT6yPh4xqD033FLWHA",
+      "id": "TJDnDT6yPh4xqD033FLWHA",
+      "lat": 35.728734,
+      "lng": 139.720141
+    },
+    {
       "name": "タイトーステーション池袋西口",
       "address": "東京都 豊島区 西池袋 1-15-9",
       "pref": "東京都",
@@ -10374,6 +10374,17 @@
       "id": "RYxU68tj--S9fwyDQurshQ",
       "lat": 35.653822,
       "lng": 139.882741
+    },
+    {
+      "name": "イトーヨーカドー小岩",
+      "address": "東京都 江戸川区 西小岩 1-24-1",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "lat": 35.733625,
+      "lng": 139.881368
     },
     {
       "name": "NOSICA葛西",
@@ -21695,6 +21706,17 @@
       "lng": 134.201383
     },
     {
+      "name": "namcoイオンモール日吉津",
+      "address": "鳥取県 西伯郡日吉津村 日吉津 1160-1　イオンモール日吉津西館2F",
+      "pref": "鳥取県",
+      "machines": 4,
+      "area": "JP-31",
+      "loc_id": "eWVbpg_dB74aCIZ_pXjfiQ",
+      "id": "eWVbpg_dB74aCIZ_pXjfiQ",
+      "lat": 35.445769,
+      "lng": 133.387346
+    },
+    {
       "name": "アピナ鳥取",
       "address": "鳥取県 鳥取市 南隈 541　トリニティモールAゾーン2F",
       "pref": "鳥取県",
@@ -27941,6 +27963,17 @@
       "id": "DuJdE7b_npU5kXGrH_7YZA",
       "lat": 26.317208,
       "lng": 127.75714
+    },
+    {
+      "name": "モーリーファンタジー北谷",
+      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
+      "pref": "沖縄県",
+      "machines": 1,
+      "area": "JP-47",
+      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
+      "id": "hHRjavqRUh4o28H5n_EOYA",
+      "lat": 26.314382,
+      "lng": 127.75715
     },
     {
       "name": "沖縄西原あそびタウン",

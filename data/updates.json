@@ -1,4 +1,67 @@
 {
+  "2026-12-15": {
+    "added": [
+      {
+        "name": "ナンジャタウン",
+        "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
+        "pref": "東京都",
+        "machines": 4,
+        "area": "JP-13",
+        "loc_id": "TJDnDT6yPh4xqD033FLWHA",
+        "id": "TJDnDT6yPh4xqD033FLWHA",
+        "lat": 35.728734,
+        "lng": 139.720141
+      },
+      {
+        "name": "イトーヨーカドー小岩",
+        "address": "東京都 江戸川区 西小岩 1-24-1",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+        "id": "NbITNUqM4Pv2cOEuk8vRPw",
+        "lat": 35.733625,
+        "lng": 139.881368
+      },
+      {
+        "name": "namcoイオンモール日吉津",
+        "address": "鳥取県 西伯郡日吉津村 日吉津 1160-1　イオンモール日吉津西館2F",
+        "pref": "鳥取県",
+        "machines": 4,
+        "area": "JP-31",
+        "loc_id": "eWVbpg_dB74aCIZ_pXjfiQ",
+        "id": "eWVbpg_dB74aCIZ_pXjfiQ",
+        "lat": 35.445769,
+        "lng": 133.387346
+      },
+      {
+        "name": "モーリーファンタジー北谷",
+        "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
+        "pref": "沖縄県",
+        "machines": 1,
+        "area": "JP-47",
+        "loc_id": "hHRjavqRUh4o28H5n_EOYA",
+        "id": "hHRjavqRUh4o28H5n_EOYA",
+        "lat": 26.314382,
+        "lng": 127.75715
+      }
+    ],
+    "removed": [
+      {
+        "name": "ラ・ヴィーニュ新座",
+        "address": "埼玉県 新座市 野火止 5-2-60",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
+        "id": "eBapEQpPaPIFPGfF6cXo3w",
+        "lat": 35.803173,
+        "lng": 139.556962
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-14": {
     "added": [],
     "removed": [],
@@ -364,46 +427,5 @@
         }
       }
     ]
-  },
-  "2026-12-08": {
-    "added": [
-      {
-        "name": "浅草花やしき",
-        "address": "東京都 台東区 浅草 2-28-1",
-        "pref": "東京都",
-        "machines": 1,
-        "area": "JP-13",
-        "loc_id": "lvztauTwGzvKw0_DBZXDOQ",
-        "id": "lvztauTwGzvKw0_DBZXDOQ",
-        "lat": 35.715282,
-        "lng": 139.794544
-      }
-    ],
-    "removed": [
-      {
-        "name": "ナンジャタウン",
-        "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-        "pref": "東京都",
-        "machines": 4,
-        "area": "JP-13",
-        "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-        "id": "TJDnDT6yPh4xqD033FLWHA",
-        "lat": 35.728734,
-        "lng": 139.720141
-      },
-      {
-        "name": "ゲオ鹿屋",
-        "address": "鹿児島県 鹿屋市 札元 1-12-43",
-        "pref": "鹿児島県",
-        "machines": 1,
-        "area": "JP-46",
-        "loc_id": "ajYjbRCvqRZrFWdEx0uJmg",
-        "id": "ajYjbRCvqRZrFWdEx0uJmg",
-        "lat": 31.396163,
-        "lng": 130.869387
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": []
   }
 }

@@ -15654,6 +15654,17 @@
       "lng": 136.884342
     },
     {
+      "name": "タイトーステーションフェドラ大須",
+      "address": "愛知県 名古屋市中区 大須 3-30-31　萬松寺駐車場ビル1・2F",
+      "pref": "愛知県",
+      "machines": 4,
+      "area": "JP-23",
+      "loc_id": "sCDewv3uX1El61Xv5vvVxw",
+      "id": "sCDewv3uX1El61Xv5vvVxw",
+      "lat": 35.159477,
+      "lng": 136.905435
+    },
+    {
       "name": "ファンタジープラザ名古屋",
       "address": "愛知県 名古屋市北区 玄馬町 234-1　CROSS TOWN　ドン・キホーテ名古屋本店2F",
       "pref": "愛知県",
@@ -15751,17 +15762,6 @@
       "id": "72mEXfTktD4DTbj1y1DrhQ",
       "lat": 35.246206,
       "lng": 136.924866
-    },
-    {
-      "name": "タイトーステーションフェドラ大須",
-      "address": "愛知県 名古屋市中区 大須 3-30-31　萬松寺駐車場ビル1・2F",
-      "pref": "愛知県",
-      "machines": 3,
-      "area": "JP-23",
-      "loc_id": "sCDewv3uX1El61Xv5vvVxw",
-      "id": "sCDewv3uX1El61Xv5vvVxw",
-      "lat": 35.159477,
-      "lng": 136.905435
     },
     {
       "name": "ゲームパニック大須",
