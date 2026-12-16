@@ -1,32 +1,8 @@
 {
-  "date": "2026-12-16",
-  "has_update": true,
-  "added": [
-    {
-      "name": "アミュージアムアピタ東海荒尾",
-      "address": "愛知県 東海市 荒尾町 山王前60　アピタ東海荒尾店1F",
-      "pref": "愛知県",
-      "machines": 1,
-      "area": "JP-23",
-      "loc_id": "8UyNX2adTbGWpU2W9BB3LA",
-      "id": "8UyNX2adTbGWpU2W9BB3LA",
-      "lat": null,
-      "lng": null
-    }
-  ],
-  "removed": [
-    {
-      "name": "京葉アローズ 小岩倉庫",
-      "address": "東京都 江戸川区 南小岩 1-6-6",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "EVYYasdmbuVTO205cNoPiw",
-      "id": "EVYYasdmbuVTO205cNoPiw",
-      "lat": 35.729657,
-      "lng": 139.890526
-    }
-  ],
+  "date": "2026-12-17",
+  "has_update": false,
+  "added": [],
+  "removed": [],
   "machine_changed": [],
   "shop_changed": []
 }

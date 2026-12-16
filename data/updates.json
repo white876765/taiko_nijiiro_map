@@ -1,4 +1,10 @@
 {
+  "2026-12-17": {
+    "added": [],
+    "removed": [],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-16": {
     "added": [
       {
@@ -315,79 +321,6 @@
             "after": [
               35.66074,
               140.021487
-            ]
-          }
-        }
-      }
-    ]
-  },
-  "2026-12-10": {
-    "added": [
-      {
-        "name": "京葉アローズ 小岩倉庫",
-        "address": "東京都 江戸川区 南小岩 1-6-6",
-        "pref": "東京都",
-        "machines": 1,
-        "area": "JP-13",
-        "loc_id": "EVYYasdmbuVTO205cNoPiw",
-        "id": "EVYYasdmbuVTO205cNoPiw",
-        "lat": 35.729657,
-        "lng": 139.890526
-      },
-      {
-        "name": "わくわくランド",
-        "address": "滋賀県 愛知郡愛荘町 愛知川 58　平和堂愛知川店内2F",
-        "pref": "滋賀県",
-        "machines": 2,
-        "area": "JP-25",
-        "loc_id": "erNUJR7JIKc37MBGuO6JkQ",
-        "id": "erNUJR7JIKc37MBGuO6JkQ",
-        "lat": null,
-        "lng": null
-      },
-      {
-        "name": "空庭温泉",
-        "address": "大阪府 大阪市港区 弁天 1-2-3",
-        "pref": "大阪府",
-        "machines": 1,
-        "area": "JP-27",
-        "loc_id": "hUfhja13PuXfLVhC-P8L0w",
-        "id": "hUfhja13PuXfLVhC-P8L0w",
-        "lat": 34.670453,
-        "lng": 135.459879
-      }
-    ],
-    "removed": [],
-    "machine_changed": [
-      {
-        "id": "qgCK-f9IRThgAQghjYQK9Q",
-        "name": "GiGO イオンモール川口",
-        "pref": "埼玉県",
-        "before": 3,
-        "after": 2
-      },
-      {
-        "id": "3maJuGQ8lsSZE3MZQZg6nw",
-        "name": "ユーズランド高岡",
-        "pref": "富山県",
-        "before": 4,
-        "after": 2
-      }
-    ],
-    "shop_changed": [
-      {
-        "id": "nWkROWxlQTLepNatL5T5zQ",
-        "name": "ゲームゾーン東海通",
-        "pref": "愛知県",
-        "changes": {
-          "coordinates": {
-            "before": [
-              null,
-              null
-            ],
-            "after": [
-              35.110541,
-              136.886526
             ]
           }
         }
