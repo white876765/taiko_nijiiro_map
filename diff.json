@@ -1,63 +1,30 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "has_update": true,
   "added": [
     {
-      "name": "ナンジャタウン",
-      "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-      "pref": "東京都",
-      "machines": 4,
-      "area": "JP-13",
-      "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-      "id": "TJDnDT6yPh4xqD033FLWHA",
-      "lat": 35.728734,
-      "lng": 139.720141
-    },
-    {
-      "name": "イトーヨーカドー小岩",
-      "address": "東京都 江戸川区 西小岩 1-24-1",
-      "pref": "東京都",
+      "name": "アミュージアムアピタ東海荒尾",
+      "address": "愛知県 東海市 荒尾町 山王前60　アピタ東海荒尾店1F",
+      "pref": "愛知県",
       "machines": 1,
-      "area": "JP-13",
-      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "lat": 35.733625,
-      "lng": 139.881368
-    },
-    {
-      "name": "namcoイオンモール日吉津",
-      "address": "鳥取県 西伯郡日吉津村 日吉津 1160-1　イオンモール日吉津西館2F",
-      "pref": "鳥取県",
-      "machines": 4,
-      "area": "JP-31",
-      "loc_id": "eWVbpg_dB74aCIZ_pXjfiQ",
-      "id": "eWVbpg_dB74aCIZ_pXjfiQ",
-      "lat": 35.445769,
-      "lng": 133.387346
-    },
-    {
-      "name": "モーリーファンタジー北谷",
-      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-      "pref": "沖縄県",
-      "machines": 1,
-      "area": "JP-47",
-      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-      "id": "hHRjavqRUh4o28H5n_EOYA",
-      "lat": 26.314382,
-      "lng": 127.75715
+      "area": "JP-23",
+      "loc_id": "8UyNX2adTbGWpU2W9BB3LA",
+      "id": "8UyNX2adTbGWpU2W9BB3LA",
+      "lat": null,
+      "lng": null
     }
   ],
   "removed": [
     {
-      "name": "ラ・ヴィーニュ新座",
-      "address": "埼玉県 新座市 野火止 5-2-60",
-      "pref": "埼玉県",
+      "name": "京葉アローズ 小岩倉庫",
+      "address": "東京都 江戸川区 南小岩 1-6-6",
+      "pref": "東京都",
       "machines": 1,
-      "area": "JP-11",
-      "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
-      "id": "eBapEQpPaPIFPGfF6cXo3w",
-      "lat": 35.803173,
-      "lng": 139.556962
+      "area": "JP-13",
+      "loc_id": "EVYYasdmbuVTO205cNoPiw",
+      "id": "EVYYasdmbuVTO205cNoPiw",
+      "lat": 35.729657,
+      "lng": 139.890526
     }
   ],
   "machine_changed": [],

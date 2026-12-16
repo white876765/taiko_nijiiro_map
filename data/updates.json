@@ -1,4 +1,34 @@
 {
+  "2026-12-16": {
+    "added": [
+      {
+        "name": "アミュージアムアピタ東海荒尾",
+        "address": "愛知県 東海市 荒尾町 山王前60　アピタ東海荒尾店1F",
+        "pref": "愛知県",
+        "machines": 1,
+        "area": "JP-23",
+        "loc_id": "8UyNX2adTbGWpU2W9BB3LA",
+        "id": "8UyNX2adTbGWpU2W9BB3LA",
+        "lat": null,
+        "lng": null
+      }
+    ],
+    "removed": [
+      {
+        "name": "京葉アローズ 小岩倉庫",
+        "address": "東京都 江戸川区 南小岩 1-6-6",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "EVYYasdmbuVTO205cNoPiw",
+        "id": "EVYYasdmbuVTO205cNoPiw",
+        "lat": 35.729657,
+        "lng": 139.890526
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-15": {
     "added": [
       {
@@ -359,70 +389,6 @@
               35.110541,
               136.886526
             ]
-          }
-        }
-      }
-    ]
-  },
-  "2026-12-09": {
-    "added": [
-      {
-        "name": "ライフ浜甲子園",
-        "address": "兵庫県 西宮市 甲子園九番町 11-62",
-        "pref": "兵庫県",
-        "machines": 1,
-        "area": "JP-28",
-        "loc_id": "9HJWcDMWhjQOmxnP7bDlmg",
-        "id": "9HJWcDMWhjQOmxnP7bDlmg",
-        "lat": null,
-        "lng": null
-      }
-    ],
-    "removed": [
-      {
-        "name": "ゲオ東浦和",
-        "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
-        "pref": "埼玉県",
-        "machines": 1,
-        "area": "JP-11",
-        "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
-        "id": "1PMfiLdYg1bqcObl13XZgQ",
-        "lat": 35.864271,
-        "lng": 139.701877
-      },
-      {
-        "name": "クレーン倉庫あそびば水口",
-        "address": "滋賀県 甲賀市 水口町北泉 1-131",
-        "pref": "滋賀県",
-        "machines": 1,
-        "area": "JP-25",
-        "loc_id": "BlcJYL6zrkpSn5siIa1YQQ",
-        "id": "BlcJYL6zrkpSn5siIa1YQQ",
-        "lat": 34.984043,
-        "lng": 136.142845
-      },
-      {
-        "name": "淡路ワールドパークONOKORO",
-        "address": "兵庫県 淡路市 塩田新島 8-5　淡路ワールドパークONOKORO内ゲームコーナー",
-        "pref": "兵庫県",
-        "machines": 1,
-        "area": "JP-28",
-        "loc_id": "qsfsdg01IbiOuhGHrlZOVQ",
-        "id": "qsfsdg01IbiOuhGHrlZOVQ",
-        "lat": 34.439699,
-        "lng": 134.915016
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": [
-      {
-        "id": "JUZEMwMT_gsRUleEjU5IVQ",
-        "name": "キャッツアイ新札幌",
-        "pref": "北海道",
-        "changes": {
-          "address": {
-            "before": "北海道 札幌市厚別区 厚別東五条 1　ホーマックスーパーデポ厚別東店横",
-            "after": "北海道 札幌市厚別区 厚別東五条 1-1-10"
           }
         }
       }
