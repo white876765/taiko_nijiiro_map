@@ -1,8 +1,43 @@
 {
-  "date": "2026-12-17",
-  "has_update": false,
-  "added": [],
-  "removed": [],
+  "date": "2026-12-18",
+  "has_update": true,
+  "added": [
+    {
+      "name": "ソユーゲームフィールド川口",
+      "address": "埼玉県 川口市 並木元町 1-79　アリオ川口3F",
+      "pref": "埼玉県",
+      "machines": 2,
+      "area": "JP-11",
+      "loc_id": "NS6V4uuplRJHk-OL5fQvQA",
+      "id": "NS6V4uuplRJHk-OL5fQvQA",
+      "lat": 35.807118,
+      "lng": 139.714135
+    },
+    {
+      "name": "京葉アローズ 小岩倉庫",
+      "address": "東京都 江戸川区 南小岩 1-6-6",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "EVYYasdmbuVTO205cNoPiw",
+      "id": "EVYYasdmbuVTO205cNoPiw",
+      "lat": 35.729657,
+      "lng": 139.890526
+    }
+  ],
+  "removed": [
+    {
+      "name": "スイーツファンタジーパックン戸塚",
+      "address": "神奈川県 横浜市戸塚区 上倉田町 769-1　アピタ戸塚店3F",
+      "pref": "神奈川県",
+      "machines": 1,
+      "area": "JP-14",
+      "loc_id": "csuzBwt5Beu4632TS9sTFQ",
+      "id": "csuzBwt5Beu4632TS9sTFQ",
+      "lat": 35.399094,
+      "lng": 139.537546
+    }
+  ],
   "machine_changed": [],
   "shop_changed": []
 }

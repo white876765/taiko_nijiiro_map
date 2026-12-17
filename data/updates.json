@@ -1,4 +1,45 @@
 {
+  "2026-12-18": {
+    "added": [
+      {
+        "name": "ソユーゲームフィールド川口",
+        "address": "埼玉県 川口市 並木元町 1-79　アリオ川口3F",
+        "pref": "埼玉県",
+        "machines": 2,
+        "area": "JP-11",
+        "loc_id": "NS6V4uuplRJHk-OL5fQvQA",
+        "id": "NS6V4uuplRJHk-OL5fQvQA",
+        "lat": 35.807118,
+        "lng": 139.714135
+      },
+      {
+        "name": "京葉アローズ 小岩倉庫",
+        "address": "東京都 江戸川区 南小岩 1-6-6",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "EVYYasdmbuVTO205cNoPiw",
+        "id": "EVYYasdmbuVTO205cNoPiw",
+        "lat": 35.729657,
+        "lng": 139.890526
+      }
+    ],
+    "removed": [
+      {
+        "name": "スイーツファンタジーパックン戸塚",
+        "address": "神奈川県 横浜市戸塚区 上倉田町 769-1　アピタ戸塚店3F",
+        "pref": "神奈川県",
+        "machines": 1,
+        "area": "JP-14",
+        "loc_id": "csuzBwt5Beu4632TS9sTFQ",
+        "id": "csuzBwt5Beu4632TS9sTFQ",
+        "lat": 35.399094,
+        "lng": 139.537546
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-17": {
     "added": [],
     "removed": [],
@@ -214,117 +255,5 @@
     ],
     "machine_changed": [],
     "shop_changed": []
-  },
-  "2026-12-11": {
-    "added": [
-      {
-        "name": "モーリーファンタジー佐原東",
-        "address": "茨城県 稲敷市 西代 1495　西代SCパルナ2F",
-        "pref": "茨城県",
-        "machines": 1,
-        "area": "JP-08",
-        "loc_id": "QF1_-d-VJG6_02tSguzTmw",
-        "id": "QF1_-d-VJG6_02tSguzTmw",
-        "lat": 35.91754,
-        "lng": 140.488984
-      },
-      {
-        "name": "ゲオ東浦和",
-        "address": "埼玉県 さいたま市緑区 東浦和 1-5-8　ロイヤルヒルズ池田",
-        "pref": "埼玉県",
-        "machines": 1,
-        "area": "JP-11",
-        "loc_id": "1PMfiLdYg1bqcObl13XZgQ",
-        "id": "1PMfiLdYg1bqcObl13XZgQ",
-        "lat": 35.864271,
-        "lng": 139.701877
-      }
-    ],
-    "removed": [
-      {
-        "name": "山田レジャーセンター",
-        "address": "岩手県 下閉伊郡山田町 川向町 5-11　白土ビル1F",
-        "pref": "岩手県",
-        "machines": 1,
-        "area": "JP-03",
-        "loc_id": "sSw0hC0OSY8E_6zRdSU4JQ",
-        "id": "sSw0hC0OSY8E_6zRdSU4JQ",
-        "lat": 39.464901,
-        "lng": 141.950783
-      }
-    ],
-    "machine_changed": [
-      {
-        "id": "tsiNU4QZ2WKuZci4VqlNYg",
-        "name": "ユーズランド大河原",
-        "pref": "宮城県",
-        "before": 1,
-        "after": 3
-      },
-      {
-        "id": "qnFFLlmNIN0NMyj5qQeU4Q",
-        "name": "PALO熊谷",
-        "pref": "埼玉県",
-        "before": 3,
-        "after": 2
-      },
-      {
-        "id": "f01_e6fG278Mvt73t3t3wg",
-        "name": "モーリーファンタジー飯田アップルロード",
-        "pref": "長野県",
-        "before": 1,
-        "after": 2
-      },
-      {
-        "id": "yBRB2zj92mRWtVmhYmHmzQ",
-        "name": "タイトーステーション衣山",
-        "pref": "愛媛県",
-        "before": 1,
-        "after": 2
-      },
-      {
-        "id": "9_9fZnMNNNDBncfhUgslyA",
-        "name": "タイトーステーションセントシティ小倉",
-        "pref": "福岡県",
-        "before": 2,
-        "after": 1
-      }
-    ],
-    "shop_changed": [
-      {
-        "id": "fGXc-6y64A42sWuRu4-0UA",
-        "name": "アピナラパークいわき",
-        "pref": "福島県",
-        "changes": {
-          "coordinates": {
-            "before": [
-              null,
-              null
-            ],
-            "after": [
-              37.012865,
-              140.916797
-            ]
-          }
-        }
-      },
-      {
-        "id": "6rUq1VCENi7vOvBVR8EjKw",
-        "name": "NICOPA幕張",
-        "pref": "千葉県",
-        "changes": {
-          "coordinates": {
-            "before": [
-              null,
-              null
-            ],
-            "after": [
-              35.66074,
-              140.021487
-            ]
-          }
-        }
-      }
-    ]
   }
 }
