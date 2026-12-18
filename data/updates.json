@@ -1,4 +1,67 @@
 {
+  "2026-12-19": {
+    "added": [
+      {
+        "name": "ラ・ヴィーニュ新座",
+        "address": "埼玉県 新座市 野火止 5-2-60",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
+        "id": "eBapEQpPaPIFPGfF6cXo3w",
+        "lat": 35.803173,
+        "lng": 139.556962
+      },
+      {
+        "name": "GiGO クレーンゲームオアシス長崎スタジアムシティ",
+        "address": "長崎県 長崎市 幸町 7-1　長崎スタジアムシティサウス4F",
+        "pref": "長崎県",
+        "machines": 2,
+        "area": "JP-42",
+        "loc_id": "udPIqJ3K8ffHqo19lkESjg",
+        "id": "udPIqJ3K8ffHqo19lkESjg",
+        "lat": 32.758085,
+        "lng": 129.865619
+      }
+    ],
+    "removed": [
+      {
+        "name": "ベイシア滑川モール店あそびのくに",
+        "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
+        "id": "EQc7_g2p3MyUKDjTW5VhZQ",
+        "lat": 36.059591,
+        "lng": 139.369047
+      }
+    ],
+    "machine_changed": [
+      {
+        "id": "9hqThtUwMME0MA7jUJQMaQ",
+        "name": "GiGO 武蔵小山",
+        "pref": "東京都",
+        "before": 2,
+        "after": 1
+      },
+      {
+        "id": "nWkROWxlQTLepNatL5T5zQ",
+        "name": "ゲームゾーン東海通",
+        "pref": "愛知県",
+        "before": 1,
+        "after": 2
+      },
+      {
+        "id": "LkOJjFp6t5J61jVe37dKUA",
+        "name": "ピノッキースパティオ南岩国",
+        "pref": "山口県",
+        "before": 1,
+        "after": 2
+      }
+    ],
+    "shop_changed": []
+  },
   "2026-12-18": {
     "added": [
       {
@@ -200,57 +263,6 @@
         "id": "NB4O_qlvpY6Mnr5Z8XKrhg",
         "lat": 34.71616,
         "lng": 136.486693
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": []
-  },
-  "2026-12-12": {
-    "added": [],
-    "removed": [
-      {
-        "name": "ゲームランドつがる柏",
-        "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
-        "pref": "青森県",
-        "machines": 1,
-        "area": "JP-02",
-        "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
-        "id": "Y5vRfIhq_cnJiO5cMj95pg",
-        "lat": 40.802632,
-        "lng": 140.416655
-      },
-      {
-        "name": "モーリーファンタジー木更津",
-        "address": "千葉県 木更津市 築地 1-4　イオンモール木更津　イオン木更津店2F",
-        "pref": "千葉県",
-        "machines": 1,
-        "area": "JP-12",
-        "loc_id": "vH0iYs8innEyGpAKaDmVqg",
-        "id": "vH0iYs8innEyGpAKaDmVqg",
-        "lat": 35.366073,
-        "lng": 139.908342
-      },
-      {
-        "name": "エクシブ白浜アネックス",
-        "address": "和歌山県 西牟婁郡白浜町 才野字西山 1670-44　エクシブ白浜アネックス内ゲームコーナー",
-        "pref": "和歌山県",
-        "machines": 1,
-        "area": "JP-30",
-        "loc_id": "bhl64Uul-PnDbLNrJflVkA",
-        "id": "bhl64Uul-PnDbLNrJflVkA",
-        "lat": 33.668188,
-        "lng": 135.369163
-      },
-      {
-        "name": "モーリーファンタジー北谷",
-        "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-        "pref": "沖縄県",
-        "machines": 1,
-        "area": "JP-47",
-        "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-        "id": "hHRjavqRUh4o28H5n_EOYA",
-        "lat": 26.314382,
-        "lng": 127.75715
       }
     ],
     "machine_changed": [],

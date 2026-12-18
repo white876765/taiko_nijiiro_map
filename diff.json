@@ -1,43 +1,65 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "has_update": true,
   "added": [
     {
-      "name": "ソユーゲームフィールド川口",
-      "address": "埼玉県 川口市 並木元町 1-79　アリオ川口3F",
+      "name": "ラ・ヴィーニュ新座",
+      "address": "埼玉県 新座市 野火止 5-2-60",
       "pref": "埼玉県",
-      "machines": 2,
+      "machines": 1,
       "area": "JP-11",
-      "loc_id": "NS6V4uuplRJHk-OL5fQvQA",
-      "id": "NS6V4uuplRJHk-OL5fQvQA",
-      "lat": 35.807118,
-      "lng": 139.714135
+      "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
+      "id": "eBapEQpPaPIFPGfF6cXo3w",
+      "lat": 35.803173,
+      "lng": 139.556962
     },
     {
-      "name": "京葉アローズ 小岩倉庫",
-      "address": "東京都 江戸川区 南小岩 1-6-6",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "EVYYasdmbuVTO205cNoPiw",
-      "id": "EVYYasdmbuVTO205cNoPiw",
-      "lat": 35.729657,
-      "lng": 139.890526
+      "name": "GiGO クレーンゲームオアシス長崎スタジアムシティ",
+      "address": "長崎県 長崎市 幸町 7-1　長崎スタジアムシティサウス4F",
+      "pref": "長崎県",
+      "machines": 2,
+      "area": "JP-42",
+      "loc_id": "udPIqJ3K8ffHqo19lkESjg",
+      "id": "udPIqJ3K8ffHqo19lkESjg",
+      "lat": 32.758085,
+      "lng": 129.865619
     }
   ],
   "removed": [
     {
-      "name": "スイーツファンタジーパックン戸塚",
-      "address": "神奈川県 横浜市戸塚区 上倉田町 769-1　アピタ戸塚店3F",
-      "pref": "神奈川県",
+      "name": "ベイシア滑川モール店あそびのくに",
+      "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
+      "pref": "埼玉県",
       "machines": 1,
-      "area": "JP-14",
-      "loc_id": "csuzBwt5Beu4632TS9sTFQ",
-      "id": "csuzBwt5Beu4632TS9sTFQ",
-      "lat": 35.399094,
-      "lng": 139.537546
+      "area": "JP-11",
+      "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "lat": 36.059591,
+      "lng": 139.369047
     }
   ],
-  "machine_changed": [],
+  "machine_changed": [
+    {
+      "id": "9hqThtUwMME0MA7jUJQMaQ",
+      "name": "GiGO 武蔵小山",
+      "pref": "東京都",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "id": "nWkROWxlQTLepNatL5T5zQ",
+      "name": "ゲームゾーン東海通",
+      "pref": "愛知県",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "id": "LkOJjFp6t5J61jVe37dKUA",
+      "name": "ピノッキースパティオ南岩国",
+      "pref": "山口県",
+      "before": 1,
+      "after": 2
+    }
+  ],
   "shop_changed": []
 }

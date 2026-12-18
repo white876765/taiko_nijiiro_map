@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T06:35:56+09:00",
-  "last_changed_date": "2026-12-18",
+  "fetched_at": "2026-12-19T06:23:47+09:00",
+  "last_changed_date": "2026-12-19",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -6834,6 +6834,17 @@
       "lng": 139.549083
     },
     {
+      "name": "ラ・ヴィーニュ新座",
+      "address": "埼玉県 新座市 野火止 5-2-60",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "eBapEQpPaPIFPGfF6cXo3w",
+      "id": "eBapEQpPaPIFPGfF6cXo3w",
+      "lat": 35.803173,
+      "lng": 139.556962
+    },
+    {
       "name": "スイーツファンタジーパックン桶川",
       "address": "埼玉県 桶川市 下日出谷東 2-15-1　ベニバナウォーク桶川2F",
       "pref": "埼玉県",
@@ -6997,17 +7008,6 @@
       "id": "OlrQ-Enk1FpyB6ACqj0eLw",
       "lat": 35.866912,
       "lng": 139.502739
-    },
-    {
-      "name": "ベイシア滑川モール店あそびのくに",
-      "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
-      "pref": "埼玉県",
-      "machines": 1,
-      "area": "JP-11",
-      "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
-      "id": "EQc7_g2p3MyUKDjTW5VhZQ",
-      "lat": 36.059591,
-      "lng": 139.369047
     },
     {
       "name": "あそびのくに寄居北",
@@ -9430,17 +9430,6 @@
       "lng": 139.791933
     },
     {
-      "name": "GiGO 武蔵小山",
-      "address": "東京都 品川区 小山 3-22-19",
-      "pref": "東京都",
-      "machines": 2,
-      "area": "JP-13",
-      "loc_id": "9hqThtUwMME0MA7jUJQMaQ",
-      "id": "9hqThtUwMME0MA7jUJQMaQ",
-      "lat": 35.618974,
-      "lng": 139.705255
-    },
-    {
       "name": "モーリーファンタジー品川シーサイド",
       "address": "東京都 品川区 東品川 4-12-5　イオン品川シーサイドSC　イオン品川シーサイド店2F",
       "pref": "東京都",
@@ -10143,6 +10132,17 @@
       "id": "PeHyc3QU6i85_hR5NNg50g",
       "lat": 35.607171,
       "lng": 139.733988
+    },
+    {
+      "name": "GiGO 武蔵小山",
+      "address": "東京都 品川区 小山 3-22-19",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "9hqThtUwMME0MA7jUJQMaQ",
+      "id": "9hqThtUwMME0MA7jUJQMaQ",
+      "lat": 35.618974,
+      "lng": 139.705255
     },
     {
       "name": "LABI品川大井町",
@@ -16129,6 +16129,17 @@
       "lng": 137.003825
     },
     {
+      "name": "ゲームゾーン東海通",
+      "address": "愛知県 名古屋市港区 港明 1-10-28　MEGAドン・キホーテUNY東海通店1F",
+      "pref": "愛知県",
+      "machines": 2,
+      "area": "JP-23",
+      "loc_id": "nWkROWxlQTLepNatL5T5zQ",
+      "id": "nWkROWxlQTLepNatL5T5zQ",
+      "lat": 35.110541,
+      "lng": 136.886526
+    },
+    {
       "name": "楽市楽座イオンモール名古屋茶屋",
       "address": "愛知県 名古屋市港区 西茶屋 2-11　イオンモール名古屋茶屋3F",
       "pref": "愛知県",
@@ -16710,17 +16721,6 @@
       "id": "2FoS3YWLcrqFURw2-qeSRA",
       "lat": 35.116389,
       "lng": 136.816536
-    },
-    {
-      "name": "ゲームゾーン東海通",
-      "address": "愛知県 名古屋市港区 港明 1-10-28　MEGAドン・キホーテUNY東海通店1F",
-      "pref": "愛知県",
-      "machines": 1,
-      "area": "JP-23",
-      "loc_id": "nWkROWxlQTLepNatL5T5zQ",
-      "id": "nWkROWxlQTLepNatL5T5zQ",
-      "lat": 35.110541,
-      "lng": 136.886526
     },
     {
       "name": "モーリーファンタジー名古屋茶屋",
@@ -23356,6 +23356,17 @@
       "lng": 131.865498
     },
     {
+      "name": "ピノッキースパティオ南岩国",
+      "address": "山口県 岩国市 南岩国町 1-20-30　ゆめタウン南岩国2F",
+      "pref": "山口県",
+      "machines": 2,
+      "area": "JP-35",
+      "loc_id": "LkOJjFp6t5J61jVe37dKUA",
+      "id": "LkOJjFp6t5J61jVe37dKUA",
+      "lat": 34.134855,
+      "lng": 132.202627
+    },
+    {
       "name": "フジグラン岩国店アミューズメントパーク",
       "address": "山口県 岩国市 麻里布町 2-9-8　フジグラン岩国5F",
       "pref": "山口県",
@@ -23519,17 +23530,6 @@
       "id": "_7Q8jV5rPKjQ5XNYAnls4Q",
       "lat": 34.058445,
       "lng": 131.568577
-    },
-    {
-      "name": "ピノッキースパティオ南岩国",
-      "address": "山口県 岩国市 南岩国町 1-20-30　ゆめタウン南岩国2F",
-      "pref": "山口県",
-      "machines": 1,
-      "area": "JP-35",
-      "loc_id": "LkOJjFp6t5J61jVe37dKUA",
-      "id": "LkOJjFp6t5J61jVe37dKUA",
-      "lat": 34.134855,
-      "lng": 132.202627
     },
     {
       "name": "フラーボスパティオ",
@@ -26016,6 +26016,17 @@
       "id": "nzqz0sFDHhqkOPKsoXGLYw",
       "lat": 32.789884,
       "lng": 129.86197
+    },
+    {
+      "name": "GiGO クレーンゲームオアシス長崎スタジアムシティ",
+      "address": "長崎県 長崎市 幸町 7-1　長崎スタジアムシティサウス4F",
+      "pref": "長崎県",
+      "machines": 2,
+      "area": "JP-42",
+      "loc_id": "udPIqJ3K8ffHqo19lkESjg",
+      "id": "udPIqJ3K8ffHqo19lkESjg",
+      "lat": 32.758085,
+      "lng": 129.865619
     },
     {
       "name": "アソビクル長崎戸町",
