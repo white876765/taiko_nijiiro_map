@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T05:40:49+09:00",
-  "last_changed_date": "2026-12-20",
+  "fetched_at": "2026-12-21T05:52:38+09:00",
+  "last_changed_date": "2026-12-21",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -4203,17 +4203,6 @@
       "id": "daL_NJr3Q32l4K0wxixViA",
       "lat": 36.009252,
       "lng": 140.160086
-    },
-    {
-      "name": "エスカード牛久",
-      "address": "茨城県 牛久市 牛久町 280　エスカード牛久1F",
-      "pref": "茨城県",
-      "machines": 1,
-      "area": "JP-08",
-      "loc_id": "tFfbUf1V6Av-UZ3OoI6Fvg",
-      "id": "tFfbUf1V6Av-UZ3OoI6Fvg",
-      "lat": 35.975322,
-      "lng": 140.139999
     },
     {
       "name": "GiGO トナリエクレオつくば",
@@ -10387,17 +10376,6 @@
       "lng": 139.882741
     },
     {
-      "name": "イトーヨーカドー小岩",
-      "address": "東京都 江戸川区 西小岩 1-24-1",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "id": "NbITNUqM4Pv2cOEuk8vRPw",
-      "lat": 35.733625,
-      "lng": 139.881368
-    },
-    {
       "name": "NOSICA葛西",
       "address": "東京都 江戸川区 西葛西 3-9-19　イオン葛西店3F",
       "pref": "東京都",
@@ -11839,17 +11817,6 @@
       "lng": 139.626061
     },
     {
-      "name": "スイーツファクトリーパックン長津田",
-      "address": "神奈川県 横浜市緑区 長津田みなみ台 4-7-1　アピタ長津田店2F",
-      "pref": "神奈川県",
-      "machines": 1,
-      "area": "JP-14",
-      "loc_id": "z1ogZGk5c0uWlGCFGyZXSg",
-      "id": "z1ogZGk5c0uWlGCFGyZXSg",
-      "lat": 35.518448,
-      "lng": 139.49865
-    },
-    {
       "name": "GiGO クレーンゲームオアシス都筑",
       "address": "神奈川県 横浜市都筑区 川和町 846−1",
       "pref": "神奈川県",
@@ -11881,17 +11848,6 @@
       "id": "C5Ox7_JOjgceWts51qnu2g",
       "lat": 35.361863,
       "lng": 139.6393
-    },
-    {
-      "name": "スイーツファンタジーパックン金沢文庫",
-      "address": "神奈川県 横浜市金沢区 釜利谷東 2-1-1　アピタ金沢文庫店2F",
-      "pref": "神奈川県",
-      "machines": 1,
-      "area": "JP-14",
-      "loc_id": "XvZlp7PNfIaceTHO1bt-eg",
-      "id": "XvZlp7PNfIaceTHO1bt-eg",
-      "lat": 35.341494,
-      "lng": 139.620395
     },
     {
       "name": "HapipiLandこどもの国",
@@ -28018,17 +27974,6 @@
       "id": "DuJdE7b_npU5kXGrH_7YZA",
       "lat": 26.317208,
       "lng": 127.75714
-    },
-    {
-      "name": "モーリーファンタジー北谷",
-      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-      "pref": "沖縄県",
-      "machines": 1,
-      "area": "JP-47",
-      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-      "id": "hHRjavqRUh4o28H5n_EOYA",
-      "lat": 26.314382,
-      "lng": 127.75715
     },
     {
       "name": "沖縄西原あそびタウン",

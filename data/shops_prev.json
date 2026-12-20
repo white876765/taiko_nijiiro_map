@@ -17744,6 +17744,17 @@
       "lng": 136.518339
     },
     {
+      "name": "UP・DOスポーツスタジアム津",
+      "address": "三重県 津市 神戸 203-13",
+      "pref": "三重県",
+      "machines": 1,
+      "area": "JP-24",
+      "loc_id": "NB4O_qlvpY6Mnr5Z8XKrhg",
+      "id": "NB4O_qlvpY6Mnr5Z8XKrhg",
+      "lat": 34.71616,
+      "lng": 136.486693
+    },
+    {
       "name": "モーリーファンタジー津南",
       "address": "三重県 津市 高茶屋小森町 145　イオンモール津南　イオンスタイル津南3F",
       "pref": "三重県",
@@ -19405,17 +19416,6 @@
       "lng": 135.415627
     },
     {
-      "name": "タイトーFステーションイオンフードスタイル摂津富田",
-      "address": "大阪府 高槻市 大畑町 13-1　イオンフードスタイル摂津富田店2F",
-      "pref": "大阪府",
-      "machines": 2,
-      "area": "JP-27",
-      "loc_id": "L6yKWBxveFzCNcV2p5A6Rw",
-      "id": "L6yKWBxveFzCNcV2p5A6Rw",
-      "lat": 34.837617,
-      "lng": 135.589355
-    },
-    {
       "name": "モーリーファンタジー高槻",
       "address": "大阪府 高槻市 萩之庄 3-47-2　イオン高槻店3F",
       "pref": "大阪府",
@@ -19768,6 +19768,17 @@
       "lng": 135.510915
     },
     {
+      "name": "タイトーFステーションジョイパーク泉ケ丘",
+      "address": "大阪府 堺市南区 三原台 1-1-3　ジョイパーク泉ケ丘1F　103区画",
+      "pref": "大阪府",
+      "machines": 1,
+      "area": "JP-27",
+      "loc_id": "1x1OdG9R1ICctMY151usDg",
+      "id": "1x1OdG9R1ICctMY151usDg",
+      "lat": 34.498316,
+      "lng": 135.514086
+    },
+    {
       "name": "NICOPAアクロスモール泉北",
       "address": "大阪府 堺市南区 原山台 5-9-8　アクロスモール泉北1F",
       "pref": "大阪府",
@@ -19887,6 +19898,17 @@
       "id": "new9mqUpd2SR0dF06gzz9A",
       "lat": 34.491373,
       "lng": 135.423625
+    },
+    {
+      "name": "タイトーFステーションイオンフードスタイル摂津富田",
+      "address": "大阪府 高槻市 大畑町 13-1　イオンフードスタイル摂津富田店2F",
+      "pref": "大阪府",
+      "machines": 1,
+      "area": "JP-27",
+      "loc_id": "L6yKWBxveFzCNcV2p5A6Rw",
+      "id": "L6yKWBxveFzCNcV2p5A6Rw",
+      "lat": 34.837617,
+      "lng": 135.589355
     },
     {
       "name": "DCMダイキ貝塚",
@@ -26146,6 +26168,17 @@
       "id": "UlyKGCqr6r0o45EL-OoaJA",
       "lat": 32.783109,
       "lng": 129.86484
+    },
+    {
+      "name": "滑石ショッピングセンター",
+      "address": "長崎県 長崎市 滑石 5-1-22",
+      "pref": "長崎県",
+      "machines": 1,
+      "area": "JP-42",
+      "loc_id": "krNlV4VzFWHZceThHULXAA",
+      "id": "krNlV4VzFWHZceThHULXAA",
+      "lat": null,
+      "lng": null
     },
     {
       "name": "モーリーファンタジー東長崎",
