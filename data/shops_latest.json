@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-21T05:52:38+09:00",
-  "last_changed_date": "2026-12-21",
+  "fetched_at": "2026-12-22T08:55:01+09:00",
+  "last_changed_date": "2026-12-22",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -1530,17 +1530,6 @@
       "id": "FPuQpDH2tKx2miHUAffGFg",
       "lat": 40.666617,
       "lng": 140.601765
-    },
-    {
-      "name": "マックスバリュ十和田南",
-      "address": "青森県 十和田市 相坂 小林21",
-      "pref": "青森県",
-      "machines": 1,
-      "area": "JP-02",
-      "loc_id": "lMNnjPtl8W2tGzTAFGobDw",
-      "id": "lMNnjPtl8W2tGzTAFGobDw",
-      "lat": 40.599207,
-      "lng": 141.227805
     },
     {
       "name": "モーリーファンタジー三沢",
@@ -11672,17 +11661,6 @@
       "id": "AGrynBRFY0Ra2_4NVVrWkQ",
       "lat": 35.434894,
       "lng": 139.466271
-    },
-    {
-      "name": "ファミリーランド伊勢原",
-      "address": "神奈川県 伊勢原市 桜台 1-8-1　イトーヨーカドー伊勢原店5F",
-      "pref": "神奈川県",
-      "machines": 2,
-      "area": "JP-14",
-      "loc_id": "6Mer02inNB0lkz_thpcxfA",
-      "id": "6Mer02inNB0lkz_thpcxfA",
-      "lat": 35.395136,
-      "lng": 139.314854
     },
     {
       "name": "GiGO 海老名",
@@ -27974,6 +27952,17 @@
       "id": "DuJdE7b_npU5kXGrH_7YZA",
       "lat": 26.317208,
       "lng": 127.75714
+    },
+    {
+      "name": "モーリーファンタジー北谷",
+      "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
+      "pref": "沖縄県",
+      "machines": 1,
+      "area": "JP-47",
+      "loc_id": "hHRjavqRUh4o28H5n_EOYA",
+      "id": "hHRjavqRUh4o28H5n_EOYA",
+      "lat": 26.314382,
+      "lng": 127.75715
     },
     {
       "name": "沖縄西原あそびタウン",
