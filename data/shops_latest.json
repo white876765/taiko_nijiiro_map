@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-23T07:35:41+09:00",
-  "last_changed_date": "2026-12-23",
+  "fetched_at": "2026-12-24T07:24:22+09:00",
+  "last_changed_date": "2026-12-24",
   "shops": [
     {
       "name": "ラウンドワン札幌すすきの",
@@ -1563,6 +1563,17 @@
       "id": "nLk0daZRWahnR4npRIPJsg",
       "lat": 41.29291,
       "lng": 141.207841
+    },
+    {
+      "name": "ゲームランドつがる柏",
+      "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
+      "pref": "青森県",
+      "machines": 1,
+      "area": "JP-02",
+      "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
+      "id": "Y5vRfIhq_cnJiO5cMj95pg",
+      "lat": 40.802632,
+      "lng": 140.416655
     },
     {
       "name": "モーリーファンタジー平賀",
@@ -6843,17 +6854,6 @@
       "id": "DAyoHV5wkytnicdYugZV0Q",
       "lat": 36.071069,
       "lng": 139.675204
-    },
-    {
-      "name": "ベイシア栗橋",
-      "address": "埼玉県 久喜市 栗橋東 6-15-1　ベイシア栗橋店内ゲームコーナー",
-      "pref": "埼玉県",
-      "machines": 1,
-      "area": "JP-11",
-      "loc_id": "2pCkckArT2Ky51KBmaMH2A",
-      "id": "2pCkckArT2Ky51KBmaMH2A",
-      "lat": 36.129581,
-      "lng": 139.705178
     },
     {
       "name": "GiGO HEYWORLD北本",
@@ -17181,8 +17181,8 @@
       "area": "JP-23",
       "loc_id": "8UyNX2adTbGWpU2W9BB3LA",
       "id": "8UyNX2adTbGWpU2W9BB3LA",
-      "lat": null,
-      "lng": null
+      "lat": 35.039535,
+      "lng": 136.905703
     },
     {
       "name": "アピタ東海荒尾店プラネット",
@@ -23224,6 +23224,17 @@
       "lng": 131.012931
     },
     {
+      "name": "アミュージアム新下関",
+      "address": "山口県 下関市 石原 300　コスパ新下関ブックスビル1F",
+      "pref": "山口県",
+      "machines": 2,
+      "area": "JP-35",
+      "loc_id": "MhKYRK7OxfSI2Z4KdH_6nA",
+      "id": "MhKYRK7OxfSI2Z4KdH_6nA",
+      "lat": 34.015597,
+      "lng": 130.950586
+    },
+    {
       "name": "アミパラ下関長府",
       "address": "山口県 下関市 長府才川 1-42-48",
       "pref": "山口県",
@@ -23376,17 +23387,6 @@
       "id": "Q4pP9jQZuciK5lPfhFvKRw",
       "lat": 34.042798,
       "lng": 131.815448
-    },
-    {
-      "name": "アミュージアム新下関",
-      "address": "山口県 下関市 石原 300　コスパ新下関ブックスビル1F",
-      "pref": "山口県",
-      "machines": 1,
-      "area": "JP-35",
-      "loc_id": "MhKYRK7OxfSI2Z4KdH_6nA",
-      "id": "MhKYRK7OxfSI2Z4KdH_6nA",
-      "lat": 34.015597,
-      "lng": 130.950586
     },
     {
       "name": "モーリーファンタジー下関",

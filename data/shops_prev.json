@@ -8856,17 +8856,6 @@
       "lng": 139.714862
     },
     {
-      "name": "ナンジャタウン",
-      "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-      "pref": "東京都",
-      "machines": 4,
-      "area": "JP-13",
-      "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-      "id": "TJDnDT6yPh4xqD033FLWHA",
-      "lat": 35.728734,
-      "lng": 139.720141
-    },
-    {
       "name": "タイトーステーション池袋西口",
       "address": "東京都 豊島区 西池袋 1-15-9",
       "pref": "東京都",
@@ -10361,6 +10350,17 @@
       "id": "RYxU68tj--S9fwyDQurshQ",
       "lat": 35.653822,
       "lng": 139.882741
+    },
+    {
+      "name": "イトーヨーカドー小岩",
+      "address": "東京都 江戸川区 西小岩 1-24-1",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "id": "NbITNUqM4Pv2cOEuk8vRPw",
+      "lat": 35.733625,
+      "lng": 139.881368
     },
     {
       "name": "NOSICA葛西",
@@ -16644,17 +16644,6 @@
       "lng": 136.84778
     },
     {
-      "name": "ゲームピコ南陽",
-      "address": "愛知県 名古屋市港区 春田野 1-330　イオン南陽店3F",
-      "pref": "愛知県",
-      "machines": 1,
-      "area": "JP-23",
-      "loc_id": "2FoS3YWLcrqFURw2-qeSRA",
-      "id": "2FoS3YWLcrqFURw2-qeSRA",
-      "lat": 35.116389,
-      "lng": 136.816536
-    },
-    {
       "name": "モーリーファンタジー名古屋茶屋",
       "address": "愛知県 名古屋市港区 西茶屋 2-11　イオンモール名古屋茶屋　イオン名古屋茶屋店3F",
       "pref": "愛知県",
@@ -19557,6 +19546,17 @@
       "id": "u5atmFFpjLP31OayABy0jw",
       "lat": 34.381755,
       "lng": 135.268922
+    },
+    {
+      "name": "ストライクス",
+      "address": "大阪府 泉南市 馬場 778",
+      "pref": "大阪府",
+      "machines": 2,
+      "area": "JP-27",
+      "loc_id": "k84MTat-VdBuEWyfwS-B3g",
+      "id": "k84MTat-VdBuEWyfwS-B3g",
+      "lat": 34.362133,
+      "lng": 135.273787
     },
     {
       "name": "楽市楽座イオンモール四條畷",

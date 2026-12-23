@@ -1,4 +1,60 @@
 {
+  "2026-12-24": {
+    "added": [
+      {
+        "name": "ゲームランドつがる柏",
+        "address": "青森県 つがる市 柏稲盛幾世 41　イオンモールつがる柏本館2F",
+        "pref": "青森県",
+        "machines": 1,
+        "area": "JP-02",
+        "loc_id": "Y5vRfIhq_cnJiO5cMj95pg",
+        "id": "Y5vRfIhq_cnJiO5cMj95pg",
+        "lat": 40.802632,
+        "lng": 140.416655
+      }
+    ],
+    "removed": [
+      {
+        "name": "ベイシア栗橋",
+        "address": "埼玉県 久喜市 栗橋東 6-15-1　ベイシア栗橋店内ゲームコーナー",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "2pCkckArT2Ky51KBmaMH2A",
+        "id": "2pCkckArT2Ky51KBmaMH2A",
+        "lat": 36.129581,
+        "lng": 139.705178
+      }
+    ],
+    "machine_changed": [
+      {
+        "id": "MhKYRK7OxfSI2Z4KdH_6nA",
+        "name": "アミュージアム新下関",
+        "pref": "山口県",
+        "before": 1,
+        "after": 2
+      }
+    ],
+    "shop_changed": [
+      {
+        "id": "8UyNX2adTbGWpU2W9BB3LA",
+        "name": "アミュージアムアピタ東海荒尾",
+        "pref": "愛知県",
+        "changes": {
+          "coordinates": {
+            "before": [
+              null,
+              null
+            ],
+            "after": [
+              35.039535,
+              136.905703
+            ]
+          }
+        }
+      }
+    ]
+  },
   "2026-12-23": {
     "added": [
       {
@@ -303,12 +359,6 @@
         "lng": 139.537546
       }
     ],
-    "machine_changed": [],
-    "shop_changed": []
-  },
-  "2026-12-17": {
-    "added": [],
-    "removed": [],
     "machine_changed": [],
     "shop_changed": []
   }
