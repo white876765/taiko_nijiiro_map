@@ -6854,6 +6854,17 @@
       "lng": 139.675204
     },
     {
+      "name": "ベイシア栗橋",
+      "address": "埼玉県 久喜市 栗橋東 6-15-1　ベイシア栗橋店内ゲームコーナー",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "2pCkckArT2Ky51KBmaMH2A",
+      "id": "2pCkckArT2Ky51KBmaMH2A",
+      "lat": 36.129581,
+      "lng": 139.705178
+    },
+    {
       "name": "GiGO HEYWORLD北本",
       "address": "埼玉県 北本市 深井 6-87　HEY WORLD!! 1F",
       "pref": "埼玉県",
@@ -21044,17 +21055,6 @@
       "lng": null
     },
     {
-      "name": "ホテルニューアワジ",
-      "address": "兵庫県 洲本市 小路谷 20　ホテルニューアワジ内ゲームコーナー",
-      "pref": "兵庫県",
-      "machines": 1,
-      "area": "JP-28",
-      "loc_id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-      "id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-      "lat": 34.334597,
-      "lng": 134.913552
-    },
-    {
       "name": "夢海游 淡路島",
       "address": "兵庫県 洲本市 山手 1-1-50　本館1Fゲームコーナー",
       "pref": "兵庫県",
@@ -23751,7 +23751,7 @@
     },
     {
       "name": "アミパラ丸亀",
-      "address": "香川県 丸亀市 飯野町西分字川縁甲 584-1　ハローズ棟内",
+      "address": "香川県 丸亀市 飯野町西分 字大西甲544-1",
       "pref": "香川県",
       "machines": 2,
       "area": "JP-37",

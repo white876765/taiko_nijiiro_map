@@ -1,44 +1,31 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "has_update": true,
   "added": [
     {
-      "name": "ベイシア栗橋",
-      "address": "埼玉県 久喜市 栗橋東 6-15-1　ベイシア栗橋店内ゲームコーナー",
-      "pref": "埼玉県",
+      "name": "ピーターパンと仲間たち函館",
+      "address": "北海道 函館市 美原 1-3-1　グランディールイチイ1F",
+      "pref": "北海道",
       "machines": 1,
-      "area": "JP-11",
-      "loc_id": "2pCkckArT2Ky51KBmaMH2A",
-      "id": "2pCkckArT2Ky51KBmaMH2A",
-      "lat": 36.129581,
-      "lng": 139.705178
-    }
-  ],
-  "removed": [
+      "area": "JP-01",
+      "loc_id": "7szZR3gNGKg-8KmMrggtCQ",
+      "id": "7szZR3gNGKg-8KmMrggtCQ",
+      "lat": 41.813443,
+      "lng": 140.758461
+    },
     {
-      "name": "ホテルニューアワジ",
-      "address": "兵庫県 洲本市 小路谷 20　ホテルニューアワジ内ゲームコーナー",
-      "pref": "兵庫県",
+      "name": "メジャーロード柏崎",
+      "address": "新潟県 柏崎市 柳田町 1-32",
+      "pref": "新潟県",
       "machines": 1,
-      "area": "JP-28",
-      "loc_id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-      "id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-      "lat": 34.334597,
-      "lng": 134.913552
+      "area": "JP-15",
+      "loc_id": "lM_f79dNtgpVfZeL1XH0Cg",
+      "id": "lM_f79dNtgpVfZeL1XH0Cg",
+      "lat": 37.377626,
+      "lng": 138.579843
     }
   ],
+  "removed": [],
   "machine_changed": [],
-  "shop_changed": [
-    {
-      "id": "v0V2cyongIoS1pzzxOF0Dw",
-      "name": "アミパラ丸亀",
-      "pref": "香川県",
-      "changes": {
-        "address": {
-          "before": "香川県 丸亀市 飯野町西分字川縁甲 584-1　ハローズ棟内",
-          "after": "香川県 丸亀市 飯野町西分 字大西甲544-1"
-        }
-      }
-    }
-  ]
+  "shop_changed": []
 }
