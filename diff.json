@@ -1,31 +1,65 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "has_update": true,
   "added": [
     {
-      "name": "ピーターパンと仲間たち函館",
-      "address": "北海道 函館市 美原 1-3-1　グランディールイチイ1F",
-      "pref": "北海道",
+      "name": "ベイシア滑川モール店あそびのくに",
+      "address": "埼玉県 比企郡滑川町 羽尾 2780　ベイシア滑川モール店内",
+      "pref": "埼玉県",
       "machines": 1,
-      "area": "JP-01",
-      "loc_id": "7szZR3gNGKg-8KmMrggtCQ",
-      "id": "7szZR3gNGKg-8KmMrggtCQ",
-      "lat": 41.813443,
-      "lng": 140.758461
+      "area": "JP-11",
+      "loc_id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "id": "EQc7_g2p3MyUKDjTW5VhZQ",
+      "lat": 36.059591,
+      "lng": 139.369047
     },
     {
-      "name": "メジャーロード柏崎",
-      "address": "新潟県 柏崎市 柳田町 1-32",
-      "pref": "新潟県",
+      "name": "ホテルニューアワジ",
+      "address": "兵庫県 洲本市 小路谷 20　ホテルニューアワジ内ゲームコーナー",
+      "pref": "兵庫県",
       "machines": 1,
-      "area": "JP-15",
-      "loc_id": "lM_f79dNtgpVfZeL1XH0Cg",
-      "id": "lM_f79dNtgpVfZeL1XH0Cg",
-      "lat": 37.377626,
-      "lng": 138.579843
+      "area": "JP-28",
+      "loc_id": "KjB7Zb_gcknJ2a-qVU3I_Q",
+      "id": "KjB7Zb_gcknJ2a-qVU3I_Q",
+      "lat": 34.334597,
+      "lng": 134.913552
+    },
+    {
+      "name": "大江戸温泉物語Premiumきのさき",
+      "address": "兵庫県 豊岡市 城崎町桃島 1232",
+      "pref": "兵庫県",
+      "machines": 1,
+      "area": "JP-28",
+      "loc_id": "o531LcrhzkQeBblepqhngg",
+      "id": "o531LcrhzkQeBblepqhngg",
+      "lat": 35.629664,
+      "lng": 134.817076
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "name": "モールプラザ草加",
+      "address": "埼玉県 草加市 中央 1-6　モールプラザ草加内ゲームコーナー",
+      "pref": "埼玉県",
+      "machines": 1,
+      "area": "JP-11",
+      "loc_id": "BxKOQ83sTPNitk_FbpiYfA",
+      "id": "BxKOQ83sTPNitk_FbpiYfA",
+      "lat": 35.799719,
+      "lng": 139.593185
+    },
+    {
+      "name": "京葉アローズ 小岩倉庫",
+      "address": "東京都 江戸川区 南小岩 1-6-6",
+      "pref": "東京都",
+      "machines": 1,
+      "area": "JP-13",
+      "loc_id": "EVYYasdmbuVTO205cNoPiw",
+      "id": "EVYYasdmbuVTO205cNoPiw",
+      "lat": 35.729657,
+      "lng": 139.890526
+    }
+  ],
   "machine_changed": [],
   "shop_changed": []
 }
