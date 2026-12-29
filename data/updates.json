@@ -1,4 +1,10 @@
 {
+  "2026-12-30": {
+    "added": [],
+    "removed": [],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-29": {
     "added": [
       {
@@ -269,57 +275,5 @@
         }
       }
     ]
-  },
-  "2026-12-23": {
-    "added": [
-      {
-        "name": "イトーヨーカドー小岩",
-        "address": "東京都 江戸川区 西小岩 1-24-1",
-        "pref": "東京都",
-        "machines": 1,
-        "area": "JP-13",
-        "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
-        "id": "NbITNUqM4Pv2cOEuk8vRPw",
-        "lat": 35.733625,
-        "lng": 139.881368
-      },
-      {
-        "name": "ストライクス",
-        "address": "大阪府 泉南市 馬場 778",
-        "pref": "大阪府",
-        "machines": 2,
-        "area": "JP-27",
-        "loc_id": "k84MTat-VdBuEWyfwS-B3g",
-        "id": "k84MTat-VdBuEWyfwS-B3g",
-        "lat": 34.362133,
-        "lng": 135.273787
-      }
-    ],
-    "removed": [
-      {
-        "name": "ナンジャタウン",
-        "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
-        "pref": "東京都",
-        "machines": 4,
-        "area": "JP-13",
-        "loc_id": "TJDnDT6yPh4xqD033FLWHA",
-        "id": "TJDnDT6yPh4xqD033FLWHA",
-        "lat": 35.728734,
-        "lng": 139.720141
-      },
-      {
-        "name": "ゲームピコ南陽",
-        "address": "愛知県 名古屋市港区 春田野 1-330　イオン南陽店3F",
-        "pref": "愛知県",
-        "machines": 1,
-        "area": "JP-23",
-        "loc_id": "2FoS3YWLcrqFURw2-qeSRA",
-        "id": "2FoS3YWLcrqFURw2-qeSRA",
-        "lat": 35.116389,
-        "lng": 136.816536
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": []
   }
 }
