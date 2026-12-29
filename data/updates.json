@@ -1,4 +1,56 @@
 {
+  "2026-12-29": {
+    "added": [
+      {
+        "name": "モールプラザ草加",
+        "address": "埼玉県 草加市 中央 1-6　モールプラザ草加内ゲームコーナー",
+        "pref": "埼玉県",
+        "machines": 1,
+        "area": "JP-11",
+        "loc_id": "BxKOQ83sTPNitk_FbpiYfA",
+        "id": "BxKOQ83sTPNitk_FbpiYfA",
+        "lat": 35.799719,
+        "lng": 139.593185
+      },
+      {
+        "name": "ナンジャタウン",
+        "address": "東京都 豊島区 東池袋 3　サンシャインシティ・ワールドインポートマートビル2F",
+        "pref": "東京都",
+        "machines": 4,
+        "area": "JP-13",
+        "loc_id": "TJDnDT6yPh4xqD033FLWHA",
+        "id": "TJDnDT6yPh4xqD033FLWHA",
+        "lat": 35.728734,
+        "lng": 139.720141
+      },
+      {
+        "name": "京葉アローズ 小岩倉庫",
+        "address": "東京都 江戸川区 南小岩 1-6-6",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "EVYYasdmbuVTO205cNoPiw",
+        "id": "EVYYasdmbuVTO205cNoPiw",
+        "lat": 35.729657,
+        "lng": 139.890526
+      }
+    ],
+    "removed": [
+      {
+        "name": "イトーヨーカドー小岩",
+        "address": "東京都 江戸川区 西小岩 1-24-1",
+        "pref": "東京都",
+        "machines": 1,
+        "area": "JP-13",
+        "loc_id": "NbITNUqM4Pv2cOEuk8vRPw",
+        "id": "NbITNUqM4Pv2cOEuk8vRPw",
+        "lat": 35.733625,
+        "lng": 139.881368
+      }
+    ],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-28": {
     "added": [],
     "removed": [
@@ -265,47 +317,6 @@
         "id": "2FoS3YWLcrqFURw2-qeSRA",
         "lat": 35.116389,
         "lng": 136.816536
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": []
-  },
-  "2026-12-22": {
-    "added": [
-      {
-        "name": "モーリーファンタジー北谷",
-        "address": "沖縄県 中頭郡北谷町 美浜 8-3　イオン北谷SC　イオン北谷店2F",
-        "pref": "沖縄県",
-        "machines": 1,
-        "area": "JP-47",
-        "loc_id": "hHRjavqRUh4o28H5n_EOYA",
-        "id": "hHRjavqRUh4o28H5n_EOYA",
-        "lat": 26.314382,
-        "lng": 127.75715
-      }
-    ],
-    "removed": [
-      {
-        "name": "マックスバリュ十和田南",
-        "address": "青森県 十和田市 相坂 小林21",
-        "pref": "青森県",
-        "machines": 1,
-        "area": "JP-02",
-        "loc_id": "lMNnjPtl8W2tGzTAFGobDw",
-        "id": "lMNnjPtl8W2tGzTAFGobDw",
-        "lat": 40.599207,
-        "lng": 141.227805
-      },
-      {
-        "name": "ファミリーランド伊勢原",
-        "address": "神奈川県 伊勢原市 桜台 1-8-1　イトーヨーカドー伊勢原店5F",
-        "pref": "神奈川県",
-        "machines": 2,
-        "area": "JP-14",
-        "loc_id": "6Mer02inNB0lkz_thpcxfA",
-        "id": "6Mer02inNB0lkz_thpcxfA",
-        "lat": 35.395136,
-        "lng": 139.314854
       }
     ],
     "machine_changed": [],

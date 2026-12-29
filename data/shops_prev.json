@@ -10484,17 +10484,6 @@
       "lng": 139.363266
     },
     {
-      "name": "ピーターパンと仲間たち昭島",
-      "address": "東京都 昭島市 田中町 573-1-2　モリタウン北館店内",
-      "pref": "東京都",
-      "machines": 1,
-      "area": "JP-13",
-      "loc_id": "8w_F59RGBY3E0Df9pKfMfQ",
-      "id": "8w_F59RGBY3E0Df9pKfMfQ",
-      "lat": 35.715245,
-      "lng": 139.362233
-    },
-    {
       "name": "にこぱ仙川",
       "address": "東京都 調布市 若葉町 2-1-7　島忠ホームズ仙川店2F",
       "pref": "東京都",
@@ -19568,17 +19557,6 @@
       "id": "u5atmFFpjLP31OayABy0jw",
       "lat": 34.381755,
       "lng": 135.268922
-    },
-    {
-      "name": "ストライクス",
-      "address": "大阪府 泉南市 馬場 778",
-      "pref": "大阪府",
-      "machines": 2,
-      "area": "JP-27",
-      "loc_id": "k84MTat-VdBuEWyfwS-B3g",
-      "id": "k84MTat-VdBuEWyfwS-B3g",
-      "lat": 34.362133,
-      "lng": 135.273787
     },
     {
       "name": "楽市楽座イオンモール四條畷",
