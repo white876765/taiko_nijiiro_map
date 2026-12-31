@@ -1,4 +1,10 @@
 {
+  "2027-01-01": {
+    "added": [],
+    "removed": [],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2026-12-31": {
     "added": [],
     "removed": [],
@@ -183,47 +189,5 @@
     "removed": [],
     "machine_changed": [],
     "shop_changed": []
-  },
-  "2026-12-25": {
-    "added": [
-      {
-        "name": "ベイシア栗橋",
-        "address": "埼玉県 久喜市 栗橋東 6-15-1　ベイシア栗橋店内ゲームコーナー",
-        "pref": "埼玉県",
-        "machines": 1,
-        "area": "JP-11",
-        "loc_id": "2pCkckArT2Ky51KBmaMH2A",
-        "id": "2pCkckArT2Ky51KBmaMH2A",
-        "lat": 36.129581,
-        "lng": 139.705178
-      }
-    ],
-    "removed": [
-      {
-        "name": "ホテルニューアワジ",
-        "address": "兵庫県 洲本市 小路谷 20　ホテルニューアワジ内ゲームコーナー",
-        "pref": "兵庫県",
-        "machines": 1,
-        "area": "JP-28",
-        "loc_id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-        "id": "KjB7Zb_gcknJ2a-qVU3I_Q",
-        "lat": 34.334597,
-        "lng": 134.913552
-      }
-    ],
-    "machine_changed": [],
-    "shop_changed": [
-      {
-        "id": "v0V2cyongIoS1pzzxOF0Dw",
-        "name": "アミパラ丸亀",
-        "pref": "香川県",
-        "changes": {
-          "address": {
-            "before": "香川県 丸亀市 飯野町西分字川縁甲 584-1　ハローズ棟内",
-            "after": "香川県 丸亀市 飯野町西分 字大西甲544-1"
-          }
-        }
-      }
-    ]
   }
 }
