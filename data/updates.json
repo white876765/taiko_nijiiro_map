@@ -1,4 +1,10 @@
 {
+  "2027-01-02": {
+    "added": [],
+    "removed": [],
+    "machine_changed": [],
+    "shop_changed": []
+  },
   "2027-01-01": {
     "added": [],
     "removed": [],
@@ -158,35 +164,6 @@
         "lng": 139.890526
       }
     ],
-    "machine_changed": [],
-    "shop_changed": []
-  },
-  "2026-12-26": {
-    "added": [
-      {
-        "name": "ピーターパンと仲間たち函館",
-        "address": "北海道 函館市 美原 1-3-1　グランディールイチイ1F",
-        "pref": "北海道",
-        "machines": 1,
-        "area": "JP-01",
-        "loc_id": "7szZR3gNGKg-8KmMrggtCQ",
-        "id": "7szZR3gNGKg-8KmMrggtCQ",
-        "lat": 41.813443,
-        "lng": 140.758461
-      },
-      {
-        "name": "メジャーロード柏崎",
-        "address": "新潟県 柏崎市 柳田町 1-32",
-        "pref": "新潟県",
-        "machines": 1,
-        "area": "JP-15",
-        "loc_id": "lM_f79dNtgpVfZeL1XH0Cg",
-        "id": "lM_f79dNtgpVfZeL1XH0Cg",
-        "lat": 37.377626,
-        "lng": 138.579843
-      }
-    ],
-    "removed": [],
     "machine_changed": [],
     "shop_changed": []
   }
